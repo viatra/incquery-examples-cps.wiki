@@ -6,7 +6,7 @@ This transformation takes a CPS model as input and creates the corresponding dep
 
 ### Alternatives
 
-These implementations will be created under the `transformations` folder in the repository and under the `org.eclipse.incquery.examples.cps.xfrom.m2m.<id>` namespace.
+These implementations will be created under the [transformations](https://github.com/IncQueryLabs/incquery-examples-cps/tree/master/transformations) folder in the repository and under the `org.eclipse.incquery.examples.cps.xfrom.m2m.<id>` namespace.
 
 #### Batch 
 
