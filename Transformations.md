@@ -17,14 +17,15 @@ These implementations will be created under the [transformations](https://github
 
 For the incremental alternatives, a differentiating factor is the method to identify changes in the source model which must be synchronized to the target ("dirty flag")
 
-1. Source-target comparison (`id = incr.expl`)
- * dirty: explicit traceability
-1. Source only (`id = incr.qrbm`)
- * dirty: query result bookmarking, traceability saved in deltamonitor
 1. Direct notification (`id = incr.direct`)
- * dirty: EMF adapter
-1. Filter changes  (`id = incr.aggr`)
- * dirty: low level change aggregation
+ * dirty: EMF adapter/IQBase
+1. Explicit traceability (`id = incr.expl`)
+ * dirty: traceability model state
+1. Query result traceability (`id = incr.qrt`)
+ * dirty: query result bookmarking, traceability saved in deltamonitor
+1. Partial batch transformation (`id = incr.aggr`)
+ * dirty: consider query results as notifications/events, low level change aggregation (transform bigger parts)
+ * advanced: notifications independent of source model, transformation may run in backgroud
 1. Change-driven transformations  (`id = incr.cdt`)
  * dirty: EVM activation life-cycle
 1. VIATRA EMF-based [transformation API](http://wiki.eclipse.org/VIATRA2/EMF/Transformation_API)  (`id = incr.viatra`)
