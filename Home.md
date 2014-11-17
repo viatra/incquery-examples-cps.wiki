@@ -6,3 +6,4 @@ We provide examples for many features of EMF-IncQuery, you can read the details 
 * [[Live validation|LiveValidation]]
 * [[Incremental model views|IncQueryViewers]]
 * [[Model transformations|Transformations]]
+* [[Model Generator|Model-Generator]]
