@@ -13,7 +13,7 @@ We provide examples for many features of EMF-IncQuery, you can read the details 
 * [[Incremental model views|IncQueryViewers]]
 * [[Source and target domains of the transformation|Domains]]
 * Model transformations
-  * [[CPS to Deployment Transformation|CPS-to-Deployment-Transformation]]
+  * [[Specification of the CPS to Deployment Transformation|CPS-to-Deployment-Transformation]]
   * [[Deployment Code Generation|Deployment-Code-Generation]]
   * [[Alternative transformation methods|Alternative-transformation-methods]]
 * [[Model Generator|Model-Generator]]
