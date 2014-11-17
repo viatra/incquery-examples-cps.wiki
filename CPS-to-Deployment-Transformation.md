@@ -1,0 +1,7 @@
+# Specification
+
+## Input
+
+## Output
+
+## Rules
