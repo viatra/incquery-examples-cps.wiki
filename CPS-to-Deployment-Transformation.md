@@ -42,3 +42,66 @@ The `xform.m2m.tests` projects specifies a high number of test cases that are in
 ## Run the tests
 
 Simply right-click on the `xform.m2m.tests` project and select `Run as... -> JUnit Plugin Test`.
+
+## Test case structure
+
+All specification related tests extend the `CPS2DepTest` class, which defines some extension fields:
+
+```xtend
+class CPS2DepTest {
+	protected extension Logger logger = Logger.getLogger("cps.xform.CPS2DepTest")
+	protected extension CPSTransformationWrapper xform
+	protected extension CPSModelBuilderUtil modelBuilder
+```
+
+A simple test case is structured as follows:
+
+```xtend
+@Test
+def hostIncremental() {
+ val testId = "hostIncremental"
+ info("START TEST: " + testId)
+ 
+ // use model builder to create initial model
+ val cps2dep = prepareEmptyModel(testId) 
+ 		
+ // use transformation wrapper to initialize (e.g. create rules)
+ cps2dep.initializeTransformation
+ // use transformation wrapper to execute
+ executeTransformation
+ 
+ // modify model
+ val instance = cps2dep.prepareHostInstance
+ // re-execute transformation (incremental usually ignores this call)
+ executeTransformation
+ 
+ // check results
+ cps2dep.assertHostMapping(instance)
+	
+ info("END TEST: " + testId)
+}
+```
+
+## Test with existing input model
+
+If you would like to test the transformation on your own input CPS model, take a look at the `specificInputModel` test case in `CPS2DepTest`.
+
+```xtend
+@Ignore
+@Test
+def specificInputModel(){
+  val testId = "specificInputModel"
+  info("START TEST: " + testId)
+  
+  val cpsUri = "file://my-cps-git-location/models/org.eclipse.incquery.examples.cps.instances/example.cyberphysicalsystem"
+  
+  val cps2dep = prepareCPSModel(cpsUri)
+  		
+  cps2dep.initializeTransformation
+  executeTransformation
+
+  info("END TEST: " + testId)
+}
+```
+
+Just change the resource URI to a full file path, remove or comment out the `@Ignore` and run the tests.
