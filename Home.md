@@ -11,5 +11,8 @@ We provide examples for many features of EMF-IncQuery, you can read the details 
 * [[Query-based features|QueryBasedFeatures]]
 * [[Live validation|LiveValidation]]
 * [[Incremental model views|IncQueryViewers]]
-* [[Model transformations|Transformations]]
+* Model transformations
+  * [[CPS to Deployment Transformation|CPS-to-Deployment-Transformation]]
+  * [[Deployment Code Generation|Deployment-Code-Generation]]
+  * [[Alternative transformation methods|Alternative-transformation-methods]]
 * [[Model Generator|Model-Generator]]
