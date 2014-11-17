@@ -14,6 +14,6 @@ We provide examples for many features of EMF-IncQuery, you can read the details 
 * [[Source and target domains of the transformation|Domains]]
 * Model transformations
   * [[Specification of the CPS to Deployment Transformation|CPS-to-Deployment-Transformation]]
-  * [[Deployment Code Generation|Deployment-Code-Generation]]
   * [[Alternative transformation methods|Alternative-transformation-methods]]
+  * [[Deployment Code Generation|Deployment-Code-Generation]]
 * [[Model Generator|Model-Generator]]
