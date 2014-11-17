@@ -34,3 +34,11 @@
      1. `H1` and `H2` may be the same
      1. `H2` is included in the set of values of `communicatesWith` in `H1`
      1. There is a `H1 -> Hi ->... -> H2` sequence of host instances, where `->` represents the existence of a `communicatesWith` reference.
+
+# Testing
+
+The `xform.m2m.tests` projects specifies a high number of test cases that are independent of transformation implementations and are created for allowing Test Driven Development of transformations based on the specification.
+
+## Run the tests
+
+Simply right-click on the `xform.m2m.tests` project and select `Run as... -> JUnit Plugin Test`.
