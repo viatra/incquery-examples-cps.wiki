@@ -85,7 +85,7 @@ def hostIncremental() {
 
 ## Test with existing input model
 
-If you would like to test the transformation on your own input CPS model, take a look at the `specificInputModel` test case in `CPS2DepTest`.
+If you would like to test the transformation on your own input CPS model, take a look at the `specificInputModel` test case in `InstanceModelTest.xtend` in the `<cps>.xform.m2m.tests.integration` package.
 
 ```xtend
 @Ignore
