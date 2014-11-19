@@ -28,12 +28,12 @@
   * *Traceability:* A trace is created for each transition and it refers to all behavior transition mapped from that transition (`1-to-n`).
 1. **Action mapping:** The actions of transitions are transformed into trigger references between behavior transitions.
   * A behavior transition related to a CPS transition `STr` with action `sendSignal(appTypeId,signalId)` will trigger all behavior transitions related to CPS transitions `WTr` with action `waitForSignal(signalId)`, if:
-    * The application type that contains the state machine for transition `Str` is allocated to host instance `H1`.
-    * The application type that contains the state machine for transition `Wtr` is allocated to host instance `H2`.
+    * The application instance related to the deployment application containing `STr` is allocated to host instance `H1`.
+    * The application instance related to the deployment application containing `WTr` is allocated to host instance `H2`.
     * `H1` can communicate with `H2` transitively:
-     1. `H1` and `H2` may be the same
-     1. `H2` is included in the set of values of `communicatesWith` in `H1`
-     1. There is a `H1 -> Hi ->... -> H2` sequence of host instances, where `->` represents the existence of a `communicatesWith` reference.
+      1. `H1` and `H2` may be the same
+      1. `H2` is included in the set of values of `communicatesWith` in `H1`
+      1. There is a `H1 -> Hi ->... -> H2` sequence of host instances, where `->` represents the existence of a `communicatesWith` reference.
 
 # Testing
 
