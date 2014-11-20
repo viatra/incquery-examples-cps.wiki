@@ -1,1 +1,2 @@
-This page will describe the PlanExecutor.
+# Description
+PlanExecutor is a simple workflow engine which is able to execute plans. The plan is separated by phases which consists of Operations. The other input of the PlanExecutor is one of the IInput interface implementation. IInput is able to store extra information for phases and operations. During the execution operations working on the shared object called fragment. The output of the process is the fragment.
