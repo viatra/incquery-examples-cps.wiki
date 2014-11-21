@@ -1,6 +1,7 @@
 # Description
 The model generator component is able to generate `CyberPhysicalSystem` models with the specified properties.
 The generator is built on top of the [[PlanExecutor|Plan-Executor]] and implements specific plans, phases, operations, initializer and fragment objects. The generation process is based on pseudo-random actions that means the output is deterministic according to the input parameters.
+![ModelGenerator](images/modelgenerator.png)
 
 Preferences of the model are declared in `ICPSConstraints` objects. The following constraints are available: 
 
