@@ -25,6 +25,18 @@ Preferences of the model are declared in `ICPSConstraints` objects. The followin
 
 * Number of the available signals is specified with Min-Max value
 
+# Plan
+![Plan of the CPS model generation](images/plan.png)
+The CPS plan consists of seven phases and eight operations.
+
+* Prepare: prepare the IncQueryEngine
+* SignalSet: Generate signals
+* Types: Generate Host and Application types (include StateMachines) according to the _Classes_
+* Instances: Generate Host and Application instances according to the _Classes_
+* Host Communication: Add communication lines to `HostInstances`
+* Allocations: Allocate `ApplicationInstances` to `HostInstances`
+* Actions: Generate actions to `Transitions`
+
 # Basic Usage
 First, the `ICPSConstraints` interface shall be implemented.
 ```xtend
