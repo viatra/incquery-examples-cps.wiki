@@ -24,3 +24,55 @@ Preferences of the model are declared in `ICPSConstraints` objects. The followin
  
 
 * Number of the available signals is specified with Min-Max value
+
+# Basic Usage
+First, the `ICPSConstraints` interface shall be implemented.
+```xtend
+class SimpleCPSConstraints implements ICPSConstraints {
+	
+	public String name = "Simple"
+	val hostClass1 = new HostClass(
+				"FirstHostClass",
+				new MinMaxData(1, 3), // HostTypes
+				new MinMaxData(2, 5), // HostInstances
+				new MinMaxData(1, 2) // CommLines
+			)
+	val hostClass2 = new HostClass(
+				"OtherHostClass",
+				new MinMaxData(1, 1), // HostTypes
+				new MinMaxData(2, 2), // HostInstances
+				new MinMaxData(1, 1) // CommLines
+			)
+	
+	override getHostClasses() {
+		#[hostClass, hostClass2];
+	}
+	
+	override getNumberOfSignals() {
+		new MinMaxData(1, 10);
+	}
+	
+	override getApplicationClasses() {
+		val firstAppClassAllocations = new HashMap();
+		firstAppClassAllocations.put(hostClass, 1);
+                firstAppClassAllocations.put(hostClass2, 2);
+
+		#[
+			new AppClass(
+				"FirstAppClass",
+				new MinMaxData(1, 3), // AppTypes
+				new MinMaxData(1, 2), // AppInstances
+				new MinMaxData(2, 4), // States
+				new MinMaxData(1, 2) // Transitions
+				, new Percentage(100) // PercentageOfAllocatedInstances 
+				, firstAppClassAllocations // allocationRatios
+				, new Percentage(95) // probabilityOfActionGeneration
+				, new Percentage(60) //probabilityOfSenAction
+			)
+		];
+	}
+	
+}
+```
+
+This model shall contain least one and maximum three `HostTypes` of _FirstHostClass_ and exactly one of the _OtherHostClass_. Each `HostType` of the _FirstHostClass_ shall be instantiated minimum two and maximum five times and the `HostInstances` shall communicate with one or two other instances. The _OtherHostClass_ is more stringent, it specifies the exact number of types, instances and communication lines (1,2,1). Number of the generated signals shall be in range of 1 to 10. The SimpleCPSConstraints specifies only one _ApplicationClass_, the _FirstAppClass_. Least one and maximum three _ApplicationType_ shall be created for this class. Each types of _FirstAppClass_ shall be instantiated one or two times and the `StateMachine` of the types shall contain minimum two and maximum four `States` with one or two `Transactions`. Every `ApplicationInstance` shall be allocated (PercentageOfAllocatedInstances ). Two times more application instances shall be allocated on the instances of the _OtherHostClass_ than the _FirstHostClass_ (allocationRatios). Transitions contain actions with 95% and the probability of the "sendSignal" is 60%.
