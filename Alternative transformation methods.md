@@ -11,7 +11,9 @@ These implementations will be created under the [transformations](https://github
 #### Batch 
 
 1. Xtend (`id = batch.simple`)
+  * Details at [[Simple-batch-M2M-transformation]]
 1. Xtend + EMF-IncQuery (`id = batch.eiq`)
+  * Details at [[Simple-Xtend-and-IncQuery-M2M-transformation]]
 
 #### Incremental
 
