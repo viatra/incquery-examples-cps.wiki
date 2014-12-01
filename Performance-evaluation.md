@@ -82,3 +82,12 @@ The performance of the [[Generator|Model-Generator]] can be tested with predefin
 |  1024 |  642467  |   1171992   |         11969        |
 
 ## M2M Transformation performance
+
+For the transformation alternatives we measure the runtime and memory usage of each implementation with the Client-Server and Publish-Subscribe scenarios.
+
+The runtime is measured for the first transformation (with the model already loaded into EMF) and the aggregated time of adding a new allocated client (subscriber) application instance and re-transformation.
+
+The memory usage is measured:
+* after generation (where only the model is loaded)
+* after initialization of the transformation (where the EMF-IncQuery engine is already initialized for the needed patterns where used)
+* after execution of the transformation
