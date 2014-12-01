@@ -1,16 +1,28 @@
 ## Scenario based performance evaluation
 
-### LowSynch Scenario
-
-### SimpleScaling Scenario
+Scenarios describe the structure of the input CPS model using a set of constraints and the model generator can be executed to create models with the appropriate size. These input models are then used to evaluate the performance of the [[alternative transformation implementations|Alternative-transformation-methods]].
 
 ### Client-Server Scenario
 
+This scenario creates a server host type with a single instance and a client host type with increasing number of instances. A server application type with a single instance is allocated to the server host instance and client application types with one instance each are allocated to client hosts. The state machine of the server application contains 30 states, 40 transitions (with 13-14 containing wait actions). The client application types define small state machines with 3 states, 5 transitions (with 0-2 send actions). All client hosts communicate with the server host only.
+
+This scenario results in a star-like structure where there are a large number of triggers from clients to the server.
+
 ### Publish-Subscribe Scenario
+
+This scenario is the inverse of the Client-Server scenario, with a single publisher and a large number of subscribers. The single publisher host communicates with all subscribers and the publisher state machine contains send actions that trigger some of the wait actions of the transitions of the subscriber state machine.
+
+### LowSynch Scenario
+
+This scenario generates multiple host types each with multiple instances that are interconnected. It also creates a number of application types with 1-3 instances and state machines with 5-9 states and 10-15 transitions (with 10% of the transitions have actions, 50% send and 50% wait). Only 30% of the applications are allocated to hosts.
+
+### SimpleScaling Scenario
+
+This scenario generates multiple host types each with multiple instances that are interconnected. It also creates a number of application types with 5-10 instances and state machines with 5-7 states and 7-10 transitions (with 30% of the transitions have actions, 30% send and 70% wait). Only 30% of the applications are allocated to hosts.
 
 ## Generator performance
 
-Performance of the [[Generator|Model-Generator]] can be tested with predefined scenarios. Scenarios define scalable `ICPSConstraints`. The output of the generator is depending on the input of the scenario (scale).
+The performance of the [[Generator|Model-Generator]] can be tested with predefined scenarios. Scenarios define scalable `ICPSConstraints`. The output of the generator is depending on the input of the scenario (scale).
 
 ### Client-Server Scenario
 
