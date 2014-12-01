@@ -30,8 +30,12 @@ xform = new CPS2DeploymentBatchTransformationSimple(cps2dep)
 xform.execute
 ```
 ## Optimized batch M2M transformation
-There is an optimized version available for the simple batch transformation. Its class is named `CPS2DeploymentBatchTransformationOptimized` and is based on the simple batch transformation, with additional data members used as caches, and has several speedups compared to the simple version coming from the restructured, less CPU intensive cycles. 
-The usage usage is as follows:
+In order to speed up the Xtend based variant we also developed a so called optimized version (`CPS2DeploymentBatchTransformationOptimized`). It is based on the simple batch transformation, however, includes the following optimizations:
+ * A caching mechanism that is TODO 
+ * Code restructuring for better loop execution
+  * TODO
+
+This version can be executed using the following commands:
 ```
 xform = new CPS2DeploymentBatchTransformationOptimized(cps2dep)
 xform.execute
