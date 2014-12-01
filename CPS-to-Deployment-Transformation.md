@@ -107,6 +107,9 @@ def specificInputModel(){
 Just change the resource URI to a full file path, remove or comment out the `@Ignore` and run the tests.
 
 ## Generator performance
+
+Performance of the [[Generator|Model-Generator]] can be tested with predefined scenarios. Scenarios define scalable `ICPSConstraints`. The output of the generator is depending on the input of the scenario (scale).
+
 ### LowSynch Scenario
 | Scale | EObjects | EReferences | Generating Time (ms) |
 |-------|----------|-------------|----------------------|
