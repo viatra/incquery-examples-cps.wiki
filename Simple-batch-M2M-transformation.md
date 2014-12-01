@@ -31,9 +31,9 @@ xform.execute
 ```
 ## Optimized batch M2M transformation
 In order to speed up the Xtend based variant we also developed a so called optimized version (`CPS2DeploymentBatchTransformationOptimized`). It is based on the simple batch transformation, however, includes the following optimizations:
- * A caching mechanism that is TODO 
+ * A caching mechanism that is to store the created traceability information for created model elements in map data structures (one map for both directions) to avoid traversal of traceability model. In case of BehaviorTransitions, the application type ID, action ID and HostInstance are also stored based on the CPS model for faster trigger creation. 
  * Code restructuring for better loop execution
-  * TODO
+  * When creating triggers, the data for the receiver behavior transition are obtained in the outer for loop instead of the inner for loop. 
 
 This version can be executed using the following commands:
 ```
