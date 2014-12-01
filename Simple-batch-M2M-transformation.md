@@ -23,9 +23,9 @@ Triggers are created after all other model elements are created. First all mappi
 To inspect DeploymentHost communication capability, their corresponding HostInstances are used: the communicatesWith relation is traversed using DFS. When the receiver HostInstances in the CPS model can be reached, the corresponding DeploymentHost is regarded as reachable.
 
 ## Class of the transformation and example
-The class for the transformation is an Xtend class named ´´´CPS2DeploymentBatchTransformationSimple´´´. To apply the transformation, just instantiate the class with a traceability model pointing to the CPS and Deployment model roots and invoke the ´´´execute´´´ method :
-´´´
+The class for the transformation is an Xtend class named `CPS2DeploymentBatchTransformationSimple`. To apply the transformation, just instantiate the class with a traceability model pointing to the CPS and Deployment model roots and invoke the `execute` method :
+```
 // we assume there is an initialization row before like CPSToDeployment cps2dep = ...
 xform = new CPS2DeploymentBatchTransformationOptimized(cps2dep)
 xform.execute
-´´´
+```
