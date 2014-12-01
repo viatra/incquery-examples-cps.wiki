@@ -26,6 +26,13 @@ To inspect DeploymentHost communication capability, their corresponding HostInst
 The class for the transformation is an Xtend class named `CPS2DeploymentBatchTransformationSimple`. To apply the transformation, just instantiate the class with a traceability model pointing to the CPS and Deployment model roots and invoke the `execute` method :
 ```
 // we assume there is an initialization row before like CPSToDeployment cps2dep = ...
+xform = new CPS2DeploymentBatchTransformationSimple(cps2dep)
+xform.execute
+```
+## Optimized batch M2M transformation
+There is an optimized version available for the simple batch transformation. Its class is named `CPS2DeploymentBatchTransformationOptimized` and is based on the simple batch transformation, with additional data members used as caches, and has several speedups compared to the simple version coming from the restructured, less CPU intensive cycles. 
+The usage usage is as follows:
+```
 xform = new CPS2DeploymentBatchTransformationOptimized(cps2dep)
 xform.execute
 ```
