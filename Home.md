@@ -18,4 +18,4 @@ We provide examples for many features of EMF-IncQuery, you can read the details 
   * [[Deployment Code Generation|Deployment-Code-Generation]]
 * [[Model Generator|Model-Generator]]
 
-## [[Performance-Evaluation|Performance evaluation]]
+## [[Performance Evaluation|Performance-evaluation]]
