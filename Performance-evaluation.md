@@ -1,3 +1,7 @@
+### Initial results for M2M model transformations: [CS_PS_Performance1201.xlsx](https://github.com/IncQueryLabs/incquery-examples-cps/blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/CS_PS_Performance1201.xlsx)
+
+***
+
 ## Scenario based performance evaluation
 
 Scenarios describe the structure of the input CPS model using a set of constraints and the model generator can be executed to create models with the appropriate size. These input models are then used to evaluate the performance of the [[alternative transformation implementations|Alternative-transformation-methods]].
@@ -91,5 +95,3 @@ The memory usage is measured:
 * after generation (where only the model is loaded)
 * after initialization of the transformation (where the EMF-IncQuery engine is already initialized for the needed patterns where used)
 * after execution of the transformation
-
-Initial results available [here](https://github.com/IncQueryLabs/incquery-examples-cps/blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/CS_PS_Performance1201.xlsx)
