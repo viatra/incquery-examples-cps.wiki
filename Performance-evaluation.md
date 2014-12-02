@@ -1,6 +1,7 @@
 ### Initial results for M2M model transformations: [CS_PS_Performance.xlsx](https://github.com/IncQueryLabs/incquery-examples-cps/blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/CS_PS_Performance.xlsx)
 
-You can also find the results in CSV format [here](https://github.com/IncQueryLabs/incquery-examples-cps/blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/)
+You can also find the results in CSV format [here](https://github.com/IncQueryLabs/incquery-examples-cps/blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/).
+
 ***
 
 ## Scenario based performance evaluation
