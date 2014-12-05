@@ -62,6 +62,13 @@ This transformation method is heavily based on the Event-driven Virtual Machine 
     * Appear: Set the trigger between the BehaviorTransitions representing the matched Transitions.
     * Disappear: Remove the trigger between the BehaviorTransitions representing the matched Transitions.
 
+To resolve ordering issues, the events processing order is defined based on priorities as follows:
+HostInstance > ApplicationInstance > StateMachine > State > Transition > Trigger
+
+(A > B means event A will be processed before event B)
+
+The above order is true for each appear and update event. In the case of disappear events the order is reversed.
+
 ## Handling of 1-to-n mappings
 
 The 1-to-n mappings are mainly handled inside the event trigger patterns. Each pattern is written in a way so that it will create an event for each applicable ApplicationInstance, e.g. if a new State is added to the CPS model and there are 3 ApplicationInstances of the type that defines the StateMachine, than 3 appeared events will occur, and each of them will add a new BehaviorState to the corresponding DeploymentApplication's DeploymentBehavior.
