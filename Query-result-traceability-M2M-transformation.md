@@ -1,6 +1,6 @@
 #Query result traceability M2M transformation
 
-This page shall contain the documentation of the incremental query result traceability m2m transformation.
+This gives a short introduction on the incremental query result traceability m2m transformation.
 
 ## How does it work
 
