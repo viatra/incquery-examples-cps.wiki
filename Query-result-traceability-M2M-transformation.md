@@ -64,7 +64,7 @@ This transformation method is heavily based on the Event-driven Virtual Machine 
 
 ## Handling of 1-to-n mappings
 
-The 1-to-n mappings are mainly handled inside the event trigger patterns. Each pattern is written in a way so that it will create an appeared event for each applicable ApplicationInstance.
+The 1-to-n mappings are mainly handled inside the event trigger patterns. Each pattern is written in a way so that it will create an event for each applicable ApplicationInstance, e.g. if a new State is added to the CPS model and there are 3 ApplicationInstances of the type that defines the StateMachine, than 3 appeared events will occur, and each of them will add a new BehaviorState to the corresponding DeploymentApplication's DeploymentBehavior.
 
 ## Creation of triggers
 
