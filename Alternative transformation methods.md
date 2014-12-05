@@ -26,9 +26,10 @@ For the incremental alternatives, a differentiating factor is the method to iden
  * Details at [[Explicity-traceability-M2M-transformation]]
 1. Query result traceability (`id = incr.qrt`)
  * dirty: query result bookmarking, traceability saved in deltamonitor
+ * Details at [[Query-result-traceability-M2M-transformation]]
 1. Partial batch transformation (`id = incr.aggr`)
  * dirty: consider query results as notifications/events, low level change aggregation (transform bigger parts)
- * advanced: notifications independent of source model, transformation may run in backgroud
+ * advanced: notifications independent of source model, transformation may run in background
 1. Change-driven transformations  (`id = incr.cdt`)
  * dirty: EVM activation life-cycle
 1. VIATRA EMF-based [transformation API](http://wiki.eclipse.org/VIATRA2/EMF/Transformation_API)  (`id = incr.viatra`)
