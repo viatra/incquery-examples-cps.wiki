@@ -1,6 +1,6 @@
 #Simple Xtend and IncQuery M2M transformation
 
-This page shall contain the documentation of the batch model transformation using Xtend and EMF-IncQuery.
+This page aims to introduce the batch model transformation using Xtend and EMF-IncQuery.
 
 ## How does it work
 
