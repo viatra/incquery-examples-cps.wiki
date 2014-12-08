@@ -1,11 +1,11 @@
-The `org.eclipse.incquery.examples.cps.m2t.distributed.generator` project implements a basic model-to-text transformation. This code generator is written in _Xtend_ and it is a basic template based generator.
+The `org.eclipse.incquery.examples.cps.m2t.distributed.generator` project implements a basic model-to-text transformation. It is a basic template based generator written in _Xtend_ .
 
 ## Deployment realization
 The generated Java code realizes a "_distributed_" `Deployment` model where `Hosts` are the base elements of the distribution. Each host is a separated entity which can be run on `HostRunner` (threads). Hosts can communicate with each other via the `CommunicationNetwork` shared object.
 
 ![Code Generator](images/codegenerator.png)
 
-`Hosts` and `Applications` are data objects with state. `HostRunner` is a simple engine which triggers its host to fire available transition on every applications. The communication is asynchronous with queues.
+`Hosts` and `Applications` are data objects with states. `HostRunner` is a simple engine which triggers its hosts to fire available transitions on every applications. The communication is asynchronous and realized with queues.
 
 ## Code Generator
 The public API of the transformation contains four methods.
@@ -17,11 +17,11 @@ interface ICPSGenerator {
 	def CharSequence generateDeploymentCode(Deployment deployment) throws CPSGeneratorException
 }
 ```
-This implementation of the code generator is stateless. Each separate model element should be generated individually.
+This implementation of the code generator is stateless. Each separate model element is generated individually.
 
 
 ### Host (Generated Code)
-The host objects keep references to their applications.
+The host objects keep references to their own applications.
 ```java
 public class Host152661025 extends BaseHost {
 	
@@ -38,7 +38,7 @@ public class Host152661025 extends BaseHost {
 ```
 
 ### Application (Generated Code)
-Applications store their `ApplicationID` and their actual state of the behavior (State machine).
+Applications store their `ApplicationID` and their current state of the behavior (State machine).
 ```java 
 public class AlarmApplication extends BaseApplication<BehaviorAlarmB> {
 
@@ -133,4 +133,4 @@ public enum BehaviorAlarmB implements State<BehaviorAlarmB> {
 }
 ```
 
-In addition to the generated code `org.eclipse.incquery.examples.cps.m2t.proto.distributed` project contains the sahred part of the working code (_general_ package). Implementation of the CommunicationNetwork, the HostRunner, the BaseApplication, the BaseHost, State and the interfaces are placed there.
+In addition to the generated code `org.eclipse.incquery.examples.cps.m2t.proto.distributed` project contains the shared part of the working code (_general_ package). Implementation of the CommunicationNetwork, the HostRunner, the BaseApplication, the BaseHost, State and the interfaces are placed there.
