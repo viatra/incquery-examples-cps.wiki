@@ -1,12 +1,10 @@
 **Welcome to the EMF-IncQuery CPS Demonstrator wiki!**
 
-## Domain specific languages for the demonstrator
-
-The metamodels used in the demonstrator are described on the [[Domains]] page.
-
-## Features
+## Overview
 
 We provide examples for many features of EMF-IncQuery, you can read the details for each feature in their corresponding pages:
+
+![CPS Demonstrator overview](images/overview.png)
 
 * [[Query-based features|QueryBasedFeatures]]
 * [[Live validation|LiveValidation]]
