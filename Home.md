@@ -4,7 +4,7 @@
 
 We provide examples for many features of EMF-IncQuery, you can read the details for each feature in their corresponding pages:
 
-![CPS Demonstrator overview](images/overview.png)
+![CPS Demonstrator overview](wiki/images/overview.png)
 
 * [[Query-based features|QueryBasedFeatures]]
 * [[Live validation|LiveValidation]]
