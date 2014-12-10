@@ -1,6 +1,8 @@
 # Simple batch M2M transformation
-
 This is a pure Xtend implementation for the example transformation described in [CPS to Deployment Transformation](https://github.com/IncQueryLabs/incquery-examples-cps/wiki/CPS-to-Deployment-Transformation).
+
+## Basic idea
+The basic idea for the batch transformations - both for the simple and optimized versions - is to programmatically traverse the model that is to be transformed and apply the all transformation rules where they are applicable. Model traversal is done by using only basic language concepts and without using any advanced technologies or complex frameworks.
 
 ## How does it work
 The basic concept of this batched transformation is to transform a CPS model to a complete deployment model. This solution doesn't support incremental transformation, only the whole model can be transformed, and it uses the following steps:
@@ -40,3 +42,6 @@ This version can be executed using the following commands:
 xform = new CPS2DeploymentBatchTransformationOptimized(cps2dep)
 xform.execute
 ```
+
+## Summary and comparison
+These two batch transformation methods, compared to the other implemented transformation techniques, are proven to be the less time-effective. However, it can be said that the optimized version preformed the same transformation during half the time of the simple transformation. The memory consumption is not necessarily low, but it was not the bottleneck concerning the performance.
