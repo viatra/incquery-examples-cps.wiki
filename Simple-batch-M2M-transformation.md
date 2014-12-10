@@ -45,3 +45,5 @@ xform.execute
 
 ## Summary and comparison
 These two batch transformation methods, compared to the other implemented transformation techniques, are proven to be the less time-effective. However, it can be said that the optimized version preformed the same transformation during half the time of the simple transformation. The memory consumption is not necessarily low, but it was not the bottleneck concerning the performance.
+
+The introduced transformations are not taking changes into consideration, they always perform a complete traversal of the CPS model. This is the main reason for the bad performance results compared to the incremental transformations when there is a change int the CPS model, that needs to be propagated via a repeated transformation to the Deployment model.
