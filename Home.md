@@ -10,7 +10,7 @@ In this example (illustrated on the Figure above), the [[source domain|Domains#c
 
 Since manually creating large instance models requires a lot of effort, we developed a [[CPS Model Generator|Model-Generator]] that executes a number of generation phases defined in a [[plan|Plan-Executor]] and based on simple configuration can output arbitrarily large CPS models. The model generator is built in [Xtend](https://www.eclipse.org/xtend/) and uses [EMF-IncQuery](https://www.eclipse.org/incquery/) patterns for gathering elements for complex operations.
 
-The [[CPS-to-Deployment|CPS-to-Deployment-Transformation]] model-to-model transformation derives a deployment model from a CPS model and also creates the correspondence in a traceability model. In addition, 
+The [[CPS-to-Deployment|CPS-to-Deployment-Transformation]] model-to-model transformation derives a deployment model from a CPS model and also creates the correspondence in a traceability model. In addition, transformations should be able 
 
 We provide examples for many features of EMF-IncQuery, you can read the details for each feature in their corresponding pages:
 * [[Source and target domains|Domains]]
