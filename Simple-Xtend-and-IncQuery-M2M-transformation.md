@@ -27,7 +27,7 @@ Each time a new element of the deployment model is created, the traceability mod
 
 ## Handling of 1-to-n mappings
 
-Since the transformation is done via walking the CPS model hierarchy, the 1-to-n mappings are mostly created automatically. (Since each ApplicationInstance is checked whether it's type has a StateMachine...) The most important thing to consider is the nature of the traceability model. Since for example each State can have multiple corresponding BehaviorStates, when searching for a specific DeploymentApplication's BehaviorState using the traceability model, the correct one should be filtered.
+Since the transformation is done via traversing the CPS model hierarchy, the 1-to-n mappings are mostly created automatically. (Since each ApplicationInstance is checked whether it's type has a StateMachine...) The most important thing to consider is the nature of the traceability model. Since for example each State can have multiple corresponding BehaviorStates, when searching for a specific DeploymentApplication's BehaviorState using the traceability model, the correct one should be filtered.
 
 ## Creation of triggers
 
