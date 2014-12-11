@@ -15,7 +15,7 @@ This transformation method is heavily based on the [Event-Driven Virtual Machine
     * Disappear: Remove the DeploymentHost representing the disappeared HostInstance from the deployment model. Remove trace from traceability.
 * **ApplicationInstance**
     * Related patterns:
-        * _applicationInstance _(Event Trigger)
+        * _applicationInstance_ (Event Trigger)
         * _cps2depTrace_ (Used in transformation)
     * Appear: Create a new DeploymentApplication in the deployment model representing the appeared ApplicationInstance. Add trace to traceability.
     * Update: Update the id if required.
@@ -39,7 +39,7 @@ This transformation method is heavily based on the [Event-Driven Virtual Machine
     * Disappear: Remove the BehaviorStates representing the disappeared State from the deployment model. If this BehaviorState was the current state of it's DeploymentBehavior, set the behavior's current state to null. Remove BehaviorStates from proper trace in traceability. If no BehaviorStates are left in the trace, remove it.
 * **Transition**
     * Related patterns:
-        * _transition _(Event Trigger)
+        * _transition_ (Event Trigger)
         * _state_ (Referenced by event trigger) 
         * _stateMachine_ (Referenced by event trigger)
         * _applicationInstance_ (Referenced by event trigger)
