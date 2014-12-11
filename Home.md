@@ -12,6 +12,8 @@ Since manually creating large instance models requires a lot of effort, we devel
 
 The [[CPS-to-Deployment|CPS-to-Deployment-Transformation]] model-to-model transformation derives a deployment model from a CPS model and also creates the correspondence in a traceability model. In addition, model-to-model transformations should be able synchronize changes in the CPS model to the deployment model and the traceability model. [[Alternative transformation methods|Alternative-transformation-methods]] can be implemented, with some variant offering only batch execution functionalities (recreating the deployment and traceability models every time), while other alternatives are capable of incremental execution, where only changes are propagated.
 
+
+
 We provide examples for many features of EMF-IncQuery, you can read the details for each feature in their corresponding pages:
 * [[Source and target domains|Domains]]
 * [[CPS Model Generator|Model-Generator]]
