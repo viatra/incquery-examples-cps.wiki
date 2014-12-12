@@ -47,10 +47,11 @@ The model generator aims to output models that are similar in **fine structure**
 Randomization is controlled by min-max and percentage type parameters and ratio maps:
 * A **min-max** parameter specifies a range with a minimum and maximum value, while operations depending on the given parameter can obtain a random number that is part of the range (e.g. create statemachine with 5 to 10 states).
 * A **percentage** parameter specifies the fraction of a total, while operations may use it to decide how to distribute the choices for the possible elements (e.g. 35% of transitions in a state machine should have actions).
-* A **ratio map** parameter assigns integer values to classes, while operations may use it to distribute choices.
+* A **ratio map** parameter assigns integer values to classes, while operations may use it to distribute choices (e.g. how application instances are allocated to different host class instances).
 
 The fine structure is specified with host and application classes:
-* A **host class** determines how many host types are created (min-max), how many instances are created for each type in the class (min-max), how many other host instance is connected to each host instance (min-max), 
+* A **host class** determines how many host types are created (min-max), how many instances are created for each type in the class (min-max), how many other host instance each host instance communicates with (min-max) and how the communications are distributed among instances of different host classes (ratio map).
+
 
 ### CPS-to-Deployment Transformation
 
