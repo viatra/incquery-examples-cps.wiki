@@ -64,6 +64,7 @@ The transformation creates deployment hosts for each CPS host instance, then cre
 Implemented batch alternatives:
 * [[Simple and optimized Xtend|Simple-batch-M2M-transformation]]
 * [[Xtend and EMF-IncQuery|Simple-Xtend-and-IncQuery-M2M-transformation]]
+
 Implemented incremental alternatives:
 * [[Explicit traceability|Explicity-traceability-M2M-transformation]]
 * [[Query result bookmarking|Query-result-traceability-M2M-transformation]]
