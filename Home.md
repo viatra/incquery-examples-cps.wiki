@@ -8,7 +8,7 @@ Quick links to wiki content (use the sidebar on the right on any page):
   * [[Alternative transformation methods|Alternative-transformation-methods]]
 * Model-to-text transfromation
   * [[Deployment Code Generation|Code-Generator-(Distributed-realization,-Xtend-templates)]]
-* Additional features:
+* EMF-IncQuery extensions:
   * [[Query-based features|QueryBasedFeatures]]
   * [[Live validation|Live-Validation]]
   * [[Incremental model views|Incremental-Viewers]]
