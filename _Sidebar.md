@@ -1,3 +1,5 @@
+[[Home]]
+
 Quick links:
 * [[Domains]]
 * [[CPS Model Generator|Model-Generator]]
