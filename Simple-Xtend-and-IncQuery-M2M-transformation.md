@@ -2,6 +2,10 @@
 
 This page aims to introduce the batch model transformation using Xtend and EMF-IncQuery.
 
+## Introduction
+
+The idea behind this trasnformation variant is similar in concept to the [Simple Batch] (https://github.com/IncQueryLabs/incquery-examples-cps/wiki/Simple-batch-M2M-transformation) variant. Traverse the model and transform the elements according to the specification. The main difference is the usage of EMF-IncQuery patterns in place of complex queries (e.g. finding send and wait signal pairs), making the transformation faster and more memory efficient.
+
 ## How does it work
 
 The transformation can be separated into 2 distinct steps. Building the deployment model itself and, wherever required, setting the relationships of the model elements.
@@ -27,7 +31,7 @@ Each time a new element of the deployment model is created, the traceability mod
 
 ## Handling of 1-to-n mappings
 
-Since the transformation is done via traversing the CPS model hierarchy, the 1-to-n mappings are mostly created automatically. (Since each ApplicationInstance is checked whether it's type has a StateMachine...) The most important thing to consider is the nature of the traceability model. Since for example each State can have multiple corresponding BehaviorStates, when searching for a specific DeploymentApplication's BehaviorState using the traceability model, the correct one should be filtered.
+Since the transformation is done via traversing the CPS model hierarchy, the 1-to-n mappings are created automatically. The most important thing to consider is the nature of the traceability model. Since for example each State can have multiple corresponding BehaviorStates, when searching for a specific DeploymentApplication's BehaviorState using the traceability model, the correct one should be filtered.
 
 ## Creation of triggers
 
@@ -38,4 +42,10 @@ The main pattern used is the one named "triggerPair". This pattern returns the B
 The other important pattern is "communicatingAppInstances". This pattern searches for every ApplicationInstance pair allocated to hosts that can communicate (only directly) with each other.
 
 ## Class of the transformation
+
+The implementation of the transformation can be found in the following class:
 `CPS2DeploymentBatchTransformationEiq.xtend`
+
+## Summary and comparison
+
+This method of transformation proved to be the fastest and most memory efficient method of all the alternatives. This is mainly due to the fact that it is not required to build complex EMF-IncQuery patterns aimed at tracking changes in the model. This is also it's main handicap since the transformation is not incremental, thus it needs to traverse the cps model and rebuild the traceability and deployment model to maintain consistency.
