@@ -51,15 +51,20 @@ Randomization is controlled by min-max and percentage type parameters and ratio 
 
 The fine structure is specified with host and application classes:
 * A **host class** determines how many host types are created (min-max), how many instances are created for each type in the class (min-max), how many other host instance each host instance communicates with (min-max) and how the communications are distributed among instances of different host classes (ratio map).
+* TODO **application class**
 
 
 ### CPS-to-Deployment Transformation
 
 The [[CPS-to-Deployment|CPS-to-Deployment-Transformation]] model-to-model transformation derives a deployment model from a CPS model and also creates the correspondence in a traceability model. In addition, model-to-model transformations should be able **synchronize changes** in the CPS model to the deployment model and the traceability model. [[Alternative transformation methods|Alternative-transformation-methods]] can be implemented, with some variant offering only **batch execution** functionalities (recreating the deployment and traceability models every time), while other alternatives are capable of **incremental execution**, where only changes are propagated.
 
+TODO summary of M2M specification
+
 ### Deployment Code Generation
 
 The [[Deployment Code Generation|Code-Generator-(Distributed-realization,-Xtend-templates)]] model-to-text transformation takes a deployment model and outputs **Java code** that can simulate the dynamic behaviour of the system. Each host is executed on separate threads by **host runners**, while inter-host triggers are implemented by message passing through a simple **communication network** object. Once again, based on a single specification, multiple model-to-text alternatives can be provided, with incremental approaches re-generating only parts of the source code that are affected by deployment model changes. These changes are collected using a [[deployment change monitor|Deployment-change-monitor]], which uses EMF-IncQuery to **aggregate** low level deployment model **modifications** and **provide deltas** that specify the changed elements (hosts, applications, behaviours).
+
+TODO summary of M2T specification
 
 ### Testing
 
@@ -67,8 +72,14 @@ Each component is tested independently with their own set of **unit tests**, whi
 
 #### Unit tests
 
+TODO unit testing strategy
+
 #### Integration tests
+
+TODO integration test summary
 
 ### Performance evaluation
 
 The main goal of the demonstrator is to provide a good case study for the [[performance evaluation|Performance-evaluation]] of different implementations of the same transformation specification. Our **measurement strategy** is based on long years of experience with [benchmarking](https://github.com/FTSRG/trainbenchmark-core) model-driven applications. The measurements are performed as a series of steps, with the **runtime** and post-step **memory consumption** recorded for each step.
+
+TODO performance evaluation findings summary
