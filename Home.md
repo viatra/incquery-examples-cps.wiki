@@ -10,8 +10,8 @@ Quick links to wiki content (use the sidebar on the right on any page):
   * [[Deployment Code Generation|Code-Generator-(Distributed-realization,-Xtend-templates)]]
 * Additional features:
   * [[Query-based features|QueryBasedFeatures]]
-  * [[Live validation|LiveValidation]]
-  * [[Incremental model views|IncQueryViewers]]
+  * [[Live validation|Live-Validation]]
+  * [[Incremental model views|Incremental-Viewers]]
 * [[Performance Evaluation|Performance-evaluation]]
 
 ## Overview
