@@ -2,6 +2,10 @@
 
 This gives a short introduction on the incremental query result traceability m2m transformation.
 
+## Introduction
+
+This transformation variant is closely related to the [Explicit Traceability] (https://github.com/IncQueryLabs/incquery-examples-cps/wiki/Explicity-traceability-M2M-transformation) variant. The concept of this transformation method is to write mostly simple EMF-IncQuery patterns using only the CPS model. 
+
 ## How does it work
 
 This transformation method is heavily based on the [Event-Driven Virtual Machine (EVM)](http://wiki.eclipse.org/EMFIncQuery/DeveloperDocumentation/EventDrivenVM) provided by EMF-IncQuery. Each transformation step is triggered by an appearing or disappearing EMF-IncQuery pattern match. The transformation steps are detailed in the listing below.
@@ -78,4 +82,10 @@ The 1-to-n mappings are mainly handled inside the event trigger patterns. Each p
 Detecting new trigger pairs is entirely the job of EMF-IncQuery using the above specified patterns.
 
 ## Class of the transformation
-CPS2DeploymentTransformationQrt.xtend
+
+The implementation of the transformation can be found in the following class:
+`CPS2DeploymentTransformationQrt.xtend`
+
+## Summary and comparison
+
+Compared to the Explicit Traceability version, the reduced pattern complexity of this transformation method allows more memory efficient transformation at the price of loosing the ability to start the transformation on an already existing, partially transformed model. The speed of the transformation is comparable to that of the Explicit Traceability, while it's memory consumption is more akin to the [Simple-Xtend-and-IncQuery-M2M-transformation](https://github.com/IncQueryLabs/incquery-examples-cps/wiki/Simple-Xtend-and-IncQuery-M2M-transformation) variant.
