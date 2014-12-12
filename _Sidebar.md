@@ -1,6 +1,6 @@
-### [[Home]]
+### [[Wiki home|Home]]
 
-Quick links:
+#### Quick links:
 * [[Domains]]
 * [[CPS Model Generator|Model-Generator]]
   * [[Plan executor|Plan-Executor]]
