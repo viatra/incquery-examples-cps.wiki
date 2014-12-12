@@ -1,4 +1,4 @@
-[[Home]]
+### [[Home]]
 
 Quick links:
 * [[Domains]]
