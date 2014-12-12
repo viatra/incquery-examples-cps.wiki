@@ -33,7 +33,3 @@ For the incremental alternatives, a differentiating factor is the method to iden
 1. Change-driven transformations  (`id = incr.cdt`)
  * dirty: EVM activation life-cycle
 1. VIATRA EMF-based [transformation API](http://wiki.eclipse.org/VIATRA2/EMF/Transformation_API)  (`id = incr.viatra`)
-
-## Model-to-text transformation
-
-This transformation takes a deployment model and produces a corresponding textual representation.
