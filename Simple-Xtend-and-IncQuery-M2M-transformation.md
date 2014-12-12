@@ -39,7 +39,7 @@ The creation of the triggers was mostly done leveraging the power of EMF-IncQuer
 
 The main pattern used is the one named "triggerPair". This pattern returns the BehaviorTransition for every Tansition with wait action corresponding to the specified Transition with send action.
 
-The other important pattern is "communicatingAppInstances". This pattern searches for every ApplicationInstance pair allocated to hosts that can communicate (only directly) with each other.
+The other important pattern is "communicatingAppInstances". This pattern searches for every ApplicationInstance pair allocated to hosts that can directly communicate with each other.
 
 ## Class of the transformation
 
