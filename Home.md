@@ -1,6 +1,6 @@
 **Welcome to the EMF-IncQuery CPS Demonstrator wiki!**
 
-We provide examples for many features of EMF-IncQuery, you can read the details for each feature in their corresponding pages:
+Quick links to wiki content (use the sidebar on the right on any page):
 * [[Source and target domains|Domains]]
 * [[CPS Model Generator|Model-Generator]]
 * Model-to-model transformation
@@ -42,7 +42,15 @@ The traceability model describes the correspondence between a CPS and a deployme
 
 Since manually creating large instance models requires a lot of effort, we developed a [[CPS Model Generator|Model-Generator]] that executes a number of generation phases defined in a [[plan|Plan-Executor]] and based on simple configuration can output **arbitrarily large CPS models**. The model generator is built in [Xtend](https://www.eclipse.org/xtend/) and uses [EMF-IncQuery](https://www.eclipse.org/incquery/) patterns for gathering elements for complex operations.
 
-The model generator aims to output models that are similar in **fine structure** but have different number of elements (to generate scaled-up models) and allow some **randomization** (e.g. to create state machines with different number of states for different application types). The fine structure is specified with **host and application classes**.
+The model generator aims to output models that are similar in **fine structure** but have different number of elements (to generate scaled-up models) and allow some **randomization** (e.g. to create state machines with different number of states for different application types).
+
+Randomization is controlled by min-max and percentage type parameters and ratio maps:
+* A **min-max** parameter specifies a range with a minimum and maximum value, while operations depending on the given parameter can obtain a random number that is part of the range (e.g. create statemachine with 5 to 10 states).
+* A **percentage** parameter specifies the fraction of a total, while operations may use it to decide how to distribute the choices for the possible elements (e.g. 35% of transitions in a state machine should have actions).
+* A **ratio map** parameter assigns integer values to classes, while operations may use it to distribute choices.
+
+The fine structure is specified with host and application classes:
+* A **host class** determines how many host types are created (min-max), how many instances are created for each type in the class (min-max), how many other host instance is connected to each host instance (min-max), 
 
 ### CPS-to-Deployment Transformation
 
