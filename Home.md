@@ -51,7 +51,7 @@ Randomization is controlled by min-max and percentage type parameters and ratio 
 
 The fine structure is specified with host and application classes:
 * A **host class** determines how many host types are created (min-max), how many instances are created for each type in the class (min-max), how many other host instance each host instance communicates with (min-max) and how the communications are distributed among instances of different host classes (ratio map).
-* An **application class** determines how many application types are created (min-max), how many instances are created for each type in the class (min-max), how many states and transitions should the statemachine of each type contain (both min-max), how many of the instances are allocated (percentage), how is the allocation distributed among instances of different host classes (ratio map), how many of the transitions should define actions (percentage) and of those what is the ratio of sends (percentage).
+* An **application class** determines how many application types are created (min-max), how many instances are created for each type in the class (min-max), how many states and transitions should the state machine of each type contain (both min-max), how many of the instances are allocated (percentage), how is the allocation distributed among instances of different host classes (ratio map), how many of the transitions should define actions (percentage) and of those what is the ratio of sends (percentage).
 
 Based on a list of host and application classes as input, the CPS model generator outputs an instance model that satisfies the constraints of the classes. While min-max parameters are always satisfied, percentage and ratio map parameters may not be precisely followed (e.g. allocating 35% of 10 applications may be 3 or 4). However, for larger sizes and in general, the generated model will have the structure specified in the classes.
 
@@ -59,8 +59,7 @@ Based on a list of host and application classes as input, the CPS model generato
 
 The [[CPS-to-Deployment|CPS-to-Deployment-Transformation]] model-to-model transformation derives a deployment model from a CPS model and also creates the correspondence in a traceability model. In addition, model-to-model transformations should be able **synchronize changes** in the CPS model to the deployment model and the traceability model. [[Alternative transformation methods|Alternative-transformation-methods]] can be implemented, with some variant offering only **batch execution** functionalities (recreating the deployment and traceability models every time), while other alternatives are capable of **incremental execution**, where only changes are propagated.
 
-
-TODO summary of M2M specification
+The transformation creates deployment hosts for each CPS host instance, then creates deployment applications in these hosts for all application instances allocated to the corresponding CPS host. Next, the state machine of the application type for each mapped application instance is mapped to a deployment behaviour of the deployment application. This includes creating states and transitions as well, although the two metamodels represent state machines an behaviours in a slightly different way. Finally, transition actions are processed and trigger references are created between behaviour transitions if the model structure and the actions are set up in a given way ([Step 6. in the specification](CPS-to-Deployment-Transformation#rules)).
 
 ### Deployment Code Generation
 
