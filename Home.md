@@ -61,6 +61,13 @@ The [[CPS-to-Deployment|CPS-to-Deployment-Transformation]] model-to-model transf
 
 The transformation creates deployment hosts for each CPS host instance, then creates deployment applications in these hosts for all application instances allocated to the corresponding CPS host. Next, the state machine of the application type for each mapped application instance is mapped to a deployment behaviour of the deployment application. This includes creating states and transitions as well, although the two metamodels represent state machines an behaviours in a slightly different way. Finally, transition actions are processed and trigger references are created between behaviour transitions if the model structure and the actions are set up in a given way ([Step 6. in the specification](CPS-to-Deployment-Transformation#rules)).
 
+Implemented batch alternatives:
+* [[Simple and optimized Xtend|Simple-batch-M2M-transformation]]
+* [[Xtend and EMF-IncQuery|Simple-Xtend-and-IncQuery-M2M-transformation]]
+Implemented incremental alternatives:
+* [[Explicit traceability|Explicity-traceability-M2M-transformation]]
+* [[Query result bookmarking|Query-result-traceability-M2M-transformation]]
+
 ### Deployment Code Generation
 
 The [[Deployment Code Generation|Code-Generator-(Distributed-realization,-Xtend-templates)]] model-to-text transformation takes a deployment model and outputs **Java code** that can simulate the dynamic behaviour of the system. Each host is executed on separate threads by **host runners**, while inter-host triggers are implemented by message passing through a simple **communication network** object. Once again, based on a single specification, multiple model-to-text alternatives can be provided, with incremental approaches re-generating only parts of the source code that are affected by deployment model changes. These changes are collected using a [[deployment change monitor|Deployment-change-monitor]], which uses EMF-IncQuery to **aggregate** low level deployment model **modifications** and **provide deltas** that specify the changed elements (hosts, applications, behaviours).
@@ -81,19 +88,15 @@ The generated code uses base classes that contain model-independent code and som
 ### Testing
 
 Each component is tested independently with their own set of **unit tests**, while the complete workflow is tested by **integration tests**, both implemented in [JUnit](http://junit.org/). For those components that are planned to have multiple implementations, the unit tests are developed based on the specification of the component and each implementation is tested with the same set of tests.
-
-#### Unit tests
-
-The unit tests 
-TODO unit testing strategy
-
-#### Integration tests
-
-Integration tests are defined 
-TODO integration test summary
+* [[Unit tests for the M2M transformation|CPS-to-Deployment-Unit-Tests]]
 
 ### Performance evaluation
 
 The main goal of the demonstrator is to provide a good case study for the [[performance evaluation|Performance-evaluation]] of different implementations of the same transformation specification. Our **measurement strategy** is based on long years of experience with [benchmarking](https://github.com/FTSRG/trainbenchmark-core) model-driven applications. The measurements are performed as a series of steps, with the **runtime** and post-step **memory consumption** recorded for each step.
 
-TODO performance evaluation findings summary
+Main findings based on the evaluation:
+* The [[simple Xtend batch transformation|Simple-batch-M2M-transformation]] is faster on small models, but even its [[optimized|Simple-batch-M2M-transformation#optimized-batch-m2m-transformation]] variant cannot handle larger models effectively.
+* The [[Xtend and EMF-IncQuery batch transformation|Simple-Xtend-and-IncQuery-M2M-transformation]] is the fastest as a batch transformation and requires less memory than other EMF-IncQuery based variants, since it only matches on the CPS model which does not change during the transformation.
+* While both the [[explicit traceability|Explicity-traceability-M2M-transformation]] and [[query result bookmarking|Query-result-traceability-M2M-transformation]] incremental transformations take longer time to execute the transformation the first time, they are able to follow CPS model changes and synchronize the deployment model incrementally.
+* The explicit traceability variant consumes more memory than the other variants, since it works with complex patterns that are evaluated on the traceability and deployment model as well. In addition, this variant can be started with an existing partially transformed CPS model and only the required changes will be synchronized.
+* The query result bookmarking variant consumes similar amount of memory as the batch EMF-IncQuery variant, with the added advantage that it works incrementally by watching query result changes. However, it can only work correctly if the CPS models are only modified when the transformation is running and the deployment and traceability models are not modified.
