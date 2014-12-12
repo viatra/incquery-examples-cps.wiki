@@ -9,5 +9,5 @@
 * M2T: [[Code Generation|Code-Generator-(Distributed-realization,-Xtend-templates)]]
 * Additional features:
   * [[Query-based features|QueryBasedFeatures]]
-  * [[Live validation|LiveValidation]]
-  * [[Incremental model views|IncQueryViewers]]
+  * [[Live validation|Live-Validation]]
+  * [[Incremental model views|Incremental-Viewers]]
