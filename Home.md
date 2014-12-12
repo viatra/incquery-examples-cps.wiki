@@ -2,7 +2,7 @@
 
 ## Overview
 
-The CPS Demonstrator is specified to cover a usual workflow in Model-driven Engineering, where a system is (1) first described in a source domain model, then (2) automated model-to-model transformations are used to derive a target domain model. Finally, (3) model-to-text transformation is performed to generate code from the target domain. In addition, a model generator that can automatically create source domain models can support the correctness testing and performance evaluation of the components.
+The CPS Demonstrator is specified to cover a usual workflow in Model-driven Engineering, where a system is (1) first described in a **source domain model**, then (2) automated **model-to-model transformations** are used to derive a **target domain model**. Finally, (3) **model-to-text transformation** is performed to generate code from the target domain. In addition, a **model generator** that can automatically create source domain models can support the correctness **testing** and **performance evaluation** of the components.
 
 ![CPS Demonstrator overview](wiki/images/overview.png)
 
@@ -13,6 +13,8 @@ Since manually creating large instance models requires a lot of effort, we devel
 The [[CPS-to-Deployment|CPS-to-Deployment-Transformation]] model-to-model transformation derives a deployment model from a CPS model and also creates the correspondence in a traceability model. In addition, model-to-model transformations should be able synchronize changes in the CPS model to the deployment model and the traceability model. [[Alternative transformation methods|Alternative-transformation-methods]] can be implemented, with some variant offering only batch execution functionalities (recreating the deployment and traceability models every time), while other alternatives are capable of incremental execution, where only changes are propagated.
 
 The [[Deployment Code Generation|Code-Generator-(Distributed-realization,-Xtend-templates)]] model-to-text transformation takes a deployment model and outputs Java code that can simulate the dynamic behaviour of the system. Each host is executed on separate threads by host runners, while inter-host triggers are implemented by message passing through a simple communication network object. Once again, based on a single specification, multiple model-to-text alternatives can be provided, with incremental approaches re-generating only parts of the source code that are affected by deployment model changes. These changes are collected using a [[deployment change monitor|Deployment-change-monitor]], which uses EMF-IncQuery to aggregate low level deployment model modifications and provide deltas that specify the changed elements (hosts, applications, behaviours).
+
+Each task is tested independently with their own set of **unit tests**. 
 
 We provide examples for many features of EMF-IncQuery, you can read the details for each feature in their corresponding pages:
 * [[Source and target domains|Domains]]
