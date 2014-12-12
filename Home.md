@@ -65,7 +65,18 @@ The transformation creates deployment hosts for each CPS host instance, then cre
 
 The [[Deployment Code Generation|Code-Generator-(Distributed-realization,-Xtend-templates)]] model-to-text transformation takes a deployment model and outputs **Java code** that can simulate the dynamic behaviour of the system. Each host is executed on separate threads by **host runners**, while inter-host triggers are implemented by message passing through a simple **communication network** object. Once again, based on a single specification, multiple model-to-text alternatives can be provided, with incremental approaches re-generating only parts of the source code that are affected by deployment model changes. These changes are collected using a [[deployment change monitor|Deployment-change-monitor]], which uses EMF-IncQuery to **aggregate** low level deployment model **modifications** and **provide deltas** that specify the changed elements (hosts, applications, behaviours).
 
-TODO summary of M2T specification
+The change monitor aggregates modifications into a delta between checkpoints. The API allows creating a new checkpoint and will provide the delta between the previous and newly created checkpoints, while it also starts to record the delta starting from the new checkpoint. The delta contains a boolean value to signify that the top-level configuration has to be re-generated and three sets of elements:
+* **Appeared** since the last checkpoint: source code related to these elements has to be generated, clean up not required
+* **Disappeared** since the last checkpoint: source code related to these elements should be cleaned up
+* **Updated** since the last breakpoint: source code related to these elements has to be re-generated, clean up may be needed (e.g. file name will change)
+
+The code generator creates source code fragments from elements of the deployment model, these include:
+* **Deployment** for creating the top level configuration that sets up host objects
+* **Host** for creating the code that sets the applications for a host
+* **Application** for creating code that sets up an application, with a current state
+* **Behavior** for creating code for a deployment behaviour including states and transitions (with triggers).
+
+The generated code uses base classes that contain model-independent code and some common classes that are used for the execution (e.g. communication network).
 
 ### Testing
 
@@ -73,10 +84,12 @@ Each component is tested independently with their own set of **unit tests**, whi
 
 #### Unit tests
 
+The unit tests 
 TODO unit testing strategy
 
 #### Integration tests
 
+Integration tests are defined 
 TODO integration test summary
 
 ### Performance evaluation
