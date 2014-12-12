@@ -48,4 +48,4 @@ The implementation of the transformation can be found in the following class:
 
 ## Summary and comparison
 
-This method of transformation proved to be the fastest and most memory efficient method of all the alternatives. This is mainly due to the fact that it is not required to build complex EMF-IncQuery patterns aimed at tracking changes in the model. This is also it's main handicap since the transformation is not incremental, thus it needs to traverse the cps model and rebuild the traceability and deployment model to maintain consistency.
+This method of transformation proved to be the fastest of all alternatives, while being the most memory efficient of the transformation variants using EMF-IncQuery. This is mainly due to the fact that it is not required to build complex EMF-IncQuery patterns aimed at tracking changes in the model. This is also it's main handicap since the transformation is not incremental, thus it needs to traverse the cps model and rebuild the traceability and deployment model to maintain consistency.
