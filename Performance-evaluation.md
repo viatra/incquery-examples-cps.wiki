@@ -104,7 +104,7 @@ The results from the Client-Server scenario with 5 M2M transformation alternativ
 
 #### Model size
 
-The total size of the models for the different scales are visualized on [[Figure 1|Performance-evaluation#figure-1-model-size-for-client-server-scenario]]. The number of objects and references are measured after the execution of the transformation and include all three models (CPS, deployment and traceability). Note that both axes of the graph use logarithmic scale (power 2).
+The total size of the models for the different scales are visualized in [[Figure 1|Performance-evaluation#figure-1-model-size-for-client-server-scenario]]. The number of objects and references are measured after the execution of the transformation and include all three models (CPS, deployment and traceability). Note that both axes of the graph use logarithmic scale (power 2).
 
 ![Model size for Client-Server scenario](images/performance/clientserver-modelsize.png)
 
@@ -114,14 +114,14 @@ The number of objects reaches 1.4 million, while the number of references is mor
 
 #### Runtime
 
-The runtime of the transformations is measured twice, the first graph on [[Figure 2|Performance-evaluation#figure-2-runtime-of-1st-m2m-transformation-for-client-server-scenario]] shows the time required to execute the transformation for the first time, where the CPS model is already generated, but the deployment and traceability models are empty. The second graph on [[Figure 3|Performance-evaluation#figure-3-runtime-of-modification-and-2nd-m2m-transformation-for-client-server-scenario]] shows the time required to modify the CPS model by adding a client application instance and allocate it to a client host instance then executing the transformation again. Note that both axes of the graphs use logarithmic scale (power 2).
+The runtime of the transformations is measured twice, the first graph in [[Figure 2|Performance-evaluation#figure-2-runtime-of-1st-m2m-transformation-for-client-server-scenario]] shows the time required to execute the transformation for the first time, where the CPS model is already generated, but the deployment and traceability models are empty. The second graph in [[Figure 3|Performance-evaluation#figure-3-runtime-of-modification-and-2nd-m2m-transformation-for-client-server-scenario]] shows the time required to modify the CPS model by adding a client application instance and allocate it to a client host instance then executing the transformation again. Note that both axes of the graphs use logarithmic scale (power 2).
 
 ![Runtime of 1st M2M transformation for Client-Server scenario](images/performance/clientserver-time-1stxform.png)
 
 ###### _Figure 2. Runtime of 1st M2M transformation for Client-Server scenario_
 
 We used time limits in the performance tests, 100 seconds for the smallest scales (1-8), 300 seconds for 16, 10 minutes for larger scales (32-4096).
-* As the graph shows both the [[simple and optimized Xtend batch||Simple-and-optimized-Xtend-batch-M2M-transformation]] transformations hit this limit for models above scale 128, while they are only faster then the other variants on the smallest models. 
+* As the graph shows both the [[simple and optimized Xtend batch|Simple-and-optimized-Xtend-batch-M2M-transformation]] transformations hit this limit for models above scale 128, while they are only faster then the other variants on the smallest models. 
 * The [[Xtend and EMF-IncQuery batch|Simple-Xtend-and-IncQuery-M2M-transformation]] variant is the fastest on large models, while the [[explicit traceability|Explicity-traceability-M2M-transformation]] and [[query result bookmarking|Query-result-traceability-M2M-transformation]] variants go head-to-head with one order of magnitude slower.
 
 ![Runtime of modification and 2nd M2M transformation for Client-Server scenario](images/performance/clientserver-time-modify-2ndxform.png)
@@ -134,6 +134,12 @@ The time spent on the modification and re-transformation clearly shows the advan
 
 #### Memory
 
+The steady-state memory usage after the execution of the transformation is shown in [[Figure 4|Performance-evaluation#figure-4-memory-after-transformation-for-client-server-scenario]]. The measured value is the total used heap space of the JVM, after 5 manually triggered garbage collections and 1 second sleep. This method is used to ensure that all temporary objects are collected. Note that both axes of the graphs use logarithmic scale (power 2).
+
 ![Memory after transformation for Client-Server scenario](images/performance/clientserver-memory.png)
 
 ###### _Figure 4. Memory after transformation for Client-Server scenario_
+
+* Although the simple and optimized Xtend batch transformations use the least amount of memory, there is not much to learn from those values, since they could only finish on small models.
+* The memory usage of the three EMF-IncQuery based variants is quite close, with the explicit traceability variant using the most memory due to its more complex queries and larger number of rules.
+* The query result bookmarking variant uses less memory than the explicit traceability and is very close to the batch EMF-IncQuery variant (especially on larger models).
