@@ -1,10 +1,12 @@
-We are planning to provide multiple implementations of the same transformation tasks with different methods.
+We provide multiple implementations for the [[CPS-to-Deployment M2M transformation|CPS-to-Deployment-Transformation]]. The variants differ from each other in at least one characteristics to support comparison and evaluation. Characteristics include:
+* execution mode (batch or incremental)
+* used technologies (Xtend, EMF-IncQuery, VIATRA, other transformation tools)
+* model traversal vs. event-driven transformation
+* execution on partially transformed model
 
-## Model-to-model transformation
+The detailed description of each variant can be found on their corresponding wiki page.
 
-This transformation takes a CPS model as input and creates the corresponding deployment model.
-
-### Alternatives
+### Variants
 
 These implementations will be created under the [transformations](https://github.com/IncQueryLabs/incquery-examples-cps/tree/master/transformations) folder in the repository and under the `org.eclipse.incquery.examples.cps.xfrom.m2m.<id>` namespace.
 
@@ -33,3 +35,7 @@ For the incremental alternatives, a differentiating factor is the method to iden
 1. Change-driven transformations  (`id = incr.cdt`)
  * dirty: EVM activation life-cycle
 1. VIATRA EMF-based [transformation API](http://wiki.eclipse.org/VIATRA2/EMF/Transformation_API)  (`id = incr.viatra`)
+
+### Summary
+
+We currently implemented 4 different variants for this transformation and planned out at least 4 others that would build on our technology stack. However, we would like to invite variants using other transformation tools. Since the demonstrator is open source, this may involve users of other tools or even submitted as a case to the [Transformation Tool Contest](http://www.transformation-tool-contest.eu/).
