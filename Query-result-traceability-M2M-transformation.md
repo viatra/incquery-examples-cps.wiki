@@ -8,7 +8,7 @@ This transformation variant is closely related to the [Explicit Traceability] (h
 
 ## How does it work
 
-This transformation method is heavily based on the [Event-Driven Virtual Machine (EVM)](http://wiki.eclipse.org/EMFIncQuery/DeveloperDocumentation/EventDrivenVM) provided by EMF-IncQuery. Each transformation step is triggered by an appearing or disappearing EMF-IncQuery pattern match. The transformation steps are detailed in the listing below.
+This transformation method is heavily based on the [Event-driven Virtual Machine (EVM)](http://wiki.eclipse.org/EMFIncQuery/DeveloperDocumentation/EventDrivenVM) provided by EMF-IncQuery. Each transformation step is triggered by an appearing or disappearing EMF-IncQuery pattern match. The transformation steps are detailed in the listing below.
 
 * **HostInstance**
     * Related patterns:
