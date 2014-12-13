@@ -97,3 +97,13 @@ The memory usage is measured:
 * after generation (where only the model is loaded)
 * after initialization of the transformation (where the EMF-IncQuery engine is already initialized for the needed patterns where used)
 * after execution of the transformation
+
+### Results
+
+![Model size for Client-Server scenario](images/performance/clientserver-modelsize.png)
+
+![Runtime of 1st M2M transformation for Client-Server scenario](images/performance/clientserver-time-1stxform.png)
+
+![Runtime of modification and 2nd M2M transformation for Client-Server scenario](images/performance/clientserver-time-modify-2ndxform.png)
+
+![Memory after transformation for Client-Server scenario](images/performance/clientserver-memory.png)
