@@ -92,7 +92,7 @@ The performance of the [[Generator|Model-Generator]] can be tested with predefin
 
 ## M2M Transformation performance
 
-For the transformation alternatives we measure the runtime and memory usage of each implementation with the Client-Server and Publish-Subscribe scenarios.
+For the [[transformation alternatives|Alternative-transformation-methods]] we measure the runtime and memory usage of each implementation with the Client-Server and Publish-Subscribe scenarios.
 
 The runtime is measured for the first transformation (with the model already loaded into EMF) and the aggregated time of adding a new allocated client (subscriber) application instance and re-transformation.
 
@@ -153,17 +153,23 @@ The results presented in this section can be used as an initial evaluation of se
 
 ## M2T Transformation performance
 
-
+For the [[code generation|Code-Generator-(Distributed-realization,-Xtend-templates)]], we used the deployment models created for Client-Server scenario by the M2M transformation. We measured the resulting code size (in number of characters), the runtime of the code generation for the complete model and the memory usage after the code generation has finished. Note that these results show only the results for generating the complete model, while incremental synchronization of source code is not yet evaluated.
 
 ### Results
 
+The total size of the source code for the different scales are visualized in [[Figure 5|Performance-evaluation#figure-5-code-size-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2) and the number of characters is shown in thousands.
+
 ![Code size for Client-Server scenario](images/performance/clientserver-m2t-codesize.png)
 
-###### _Figure 7. Code size for Client-Server scenario_
+###### _Figure 5. Code size for Client-Server scenario_
+
+The runtime of the code generation for the different model scales is shown in [[Figure 6|Performance-evaluation#figure-6-code-generation-runtime-for-client-server-scenario]].
 
 ![Code generation runtime for Client-Server scenario](images/performance/clientserver-m2t-time.png)
 
-###### _Figure 7. Code generation runtime for Client-Server scenario_
+###### _Figure 6. Code generation runtime for Client-Server scenario_
+
+The steady-state memory usage after the execution of the code generation is shown in [[Figure 7|Performance-evaluation#figure-7-memory-after-code-generation-for-client-server-scenario]]. 
 
 ![Memory after code generation for Client-Server scenario](images/performance/clientserver-m2t-memory.png)
 
