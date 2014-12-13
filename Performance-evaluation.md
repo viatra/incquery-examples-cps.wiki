@@ -161,7 +161,7 @@ The results presented in this section can be used as an initial evaluation of se
 
 ## M2T Transformation performance
 
-For the [[code generation|Code-Generator-(Distributed-realization,-Xtend-templates)]], we used the deployment models created for Client-Server scenario by the M2M transformation. We measured the resulting code size (in number of characters), the runtime of the code generation for the complete model and the memory usage after the code generation has finished. Note that these results show only the results for generating the complete model, while incremental synchronization of source code is not yet evaluated.
+For the [[code generation|Code-Generator-(Distributed-realization,-Xtend-templates)]], we used the deployment models created for Client-Server scenario by the M2M transformation. We measured the resulting code size (in number of characters), the runtime of the code generation for the complete model and the memory usage after the code generation has finished. Note that these results show only the results for generating the complete model, while incremental synchronization of source code is not yet evaluated. Additionally, file handling is not included, only the generation of source code as string.
 
 ### Results
 
@@ -173,6 +173,8 @@ The total size of the source code for the different scales are visualized in [[F
 
 ![Code size for Client-Server scenario](images/performance/clientserver-m2t-codesize.png)
 
+The graph shows that the size of the generated code also increases linearly, similarly to the model size in the M2M transformation.
+ 
 ###### _Figure 5. Code size for Client-Server scenario_
 
 #### Runtime
@@ -180,6 +182,8 @@ The total size of the source code for the different scales are visualized in [[F
 The runtime of the code generation for the different model scales is shown in [[Figure 6|Performance-evaluation#figure-6-code-generation-runtime-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2).
 
 ![Code generation runtime for Client-Server scenario](images/performance/clientserver-m2t-time.png)
+
+Since there is only one implementation, there is no real comparison to make yet. However, compared to the runtime of the transformation, the time to generate the source code is minor.
 
 ###### _Figure 6. Code generation runtime for Client-Server scenario_
 
