@@ -114,13 +114,23 @@ The number of objects reaches 1.4 million, while the number of references is mor
 
 #### Runtime
 
+The runtime of the transformations is measured twice, the first graph on [[Figure 2|Performance-evaluation#figure-2-runtime-of-1st-m2m-transformation-for-client-server-scenario]] shows the time required to execute the transformation for the first time, where the CPS model is already generated, but the deployment and traceability models are empty. The second graph on [[Figure 3|Performance-evaluation#figure-3-runtime-of-modification-and-2nd-m2m-transformation-for-client-server-scenario]] shows the time required to modify the CPS model by adding a client application instance and allocate it to a client host instance then executing the transformation again. Note that both axes of the graphs use logarithmic scale (power 2).
+
 ![Runtime of 1st M2M transformation for Client-Server scenario](images/performance/clientserver-time-1stxform.png)
 
 ###### _Figure 2. Runtime of 1st M2M transformation for Client-Server scenario_
 
+We used time limits in the performance tests, 100 seconds for the smallest scales (1-8), 300 seconds for 16, 10 minutes for larger scales (32-4096).
+* As the graph shows both the [[simple and optimized Xtend batch||Simple-and-optimized-Xtend-batch-M2M-transformation]] transformations hit this limit for models above scale 128, while they are only faster then the other variants on the smallest models. 
+* The [[Xtend and EMF-IncQuery batch|Simple-Xtend-and-IncQuery-M2M-transformation]] variant is the fastest on large models, while the [[explicit traceability|Explicity-traceability-M2M-transformation]] and [[query result bookmarking|Query-result-traceability-M2M-transformation]] variants go head-to-head with one order of magnitude slower.
+
 ![Runtime of modification and 2nd M2M transformation for Client-Server scenario](images/performance/clientserver-time-modify-2ndxform.png)
 
 ###### _Figure 3. Runtime of modification and 2nd M2M transformation for Client-Server scenario_
+
+The time spent on the modification and re-transformation clearly shows the advantage of incremental variants, while batch variants take almost exactly the same time to finish as for the first transformation. 
+* The two incremental variants perform several orders of magnitude faster than any of the batch transformations.
+* The query result bookmarking transformation is slightly slower, but the difference is small. It is probably because the explicit traceability transformation uses a bit more optimized patterns, but it should be evaluated further.
 
 #### Memory
 
