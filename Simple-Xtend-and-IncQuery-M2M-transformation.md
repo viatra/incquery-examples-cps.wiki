@@ -1,6 +1,6 @@
 ## Introduction
 
-The idea behind this transformation variant is similar in concept to the [Simple Batch] (https://github.com/IncQueryLabs/incquery-examples-cps/wiki/Simple-batch-M2M-transformation) variant. Traverse the model and transform the elements according to the specification. The main difference is the usage of EMF-IncQuery patterns in place of complex queries (e.g. finding send and wait signal pairs), making the transformation faster and more memory efficient.
+The idea behind this transformation variant is similar in concept to the [[Simple-and-optimized-Xtend-batch-M2M-transformation|simple Xtend batch]] variant. Traverse the model and transform the elements according to the specification. The main difference is the usage of EMF-IncQuery patterns in place of complex queries (e.g. finding send and wait signal pairs), making the transformation faster and more memory efficient.
 
 ## How does it work
 
