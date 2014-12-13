@@ -1,6 +1,9 @@
-### Initial results for M2M model transformations: [XForm_CS_PS_Performance.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/XForm_CS_PS_Performance.xlsx)
+## Initial results
 
-You can also find the results in CSV format [here](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results).
+#### M2M transformations: [XForm_CS_PS_Performance.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/XForm_CS_PS_Performance.xlsx)
+#### M2T transformation: [CodeGenerator_ClientServer.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/CodeGenerator_ClientServer.xlsx), [CodeGenerator_PublishSubscribe.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/CodeGenerator_PublishSubscribe.xlsx)
+
+##### You can also find the results in CSV format [here](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results).
 
 ***
 
