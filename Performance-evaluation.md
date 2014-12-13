@@ -32,7 +32,7 @@ The performance of the [[Generator|Model-Generator]] can be tested with predefin
 
 ### Client-Server Scenario
 
-| Scale | EObjects | EReferences | Generating Time (ms) |
+| Scale | CPS EObjects | CPS EReferences | Generating Time (ms) |
 |-------|----------|-------------|----------------------|
 |   1   |    196   |     329     |           5          |
 |   8   |    976   |     1679    |          10          |
@@ -46,7 +46,7 @@ The performance of the [[Generator|Model-Generator]] can be tested with predefin
 
 ### Publish-Subscribe Scenario
 
-| Scale | EObjects | EReferences | Generating Time (ms) |
+| Scale | CPS EObjects | CPS EReferences | Generating Time (ms) |
 |-------|----------|-------------|----------------------|
 |   1   |    196   |     329     |           4          |
 |   8   |    976   |     1679    |           9          |
@@ -61,7 +61,7 @@ The performance of the [[Generator|Model-Generator]] can be tested with predefin
 
 ### LowSynch Scenario
 
-| Scale | EObjects | EReferences | Generating Time (ms) |
+| Scale | CPS EObjects | CPS EReferences | Generating Time (ms) |
 |-------|----------|-------------|----------------------|
 |   1   |   2401   |     4042    |          659         |
 |   8   |   21193  |    35580    |          627         |
@@ -75,7 +75,7 @@ The performance of the [[Generator|Model-Generator]] can be tested with predefin
 
 ### SimpleScaling Scenario
 
-| Scale | EObjects | EReferences | Generating Time (ms) |
+| Scale | CPS EObjects | CPS EReferences | Generating Time (ms) |
 |-------|----------|-------------|----------------------|
 |   1   |    680   |     1196    |           9          |
 |   8   |   5481   |    10094    |          39          |
@@ -127,4 +127,3 @@ The number of objects reaches 1.4 million, while the number of references is mor
 ![Memory after transformation for Client-Server scenario](images/performance/clientserver-memory.png)
 
 ###### _Figure 4. Memory after transformation for Client-Server scenario_
-
