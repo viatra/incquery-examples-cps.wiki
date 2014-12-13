@@ -102,11 +102,17 @@ The memory usage is measured:
 
 The results from the Client-Server scenario with 5 M2M transformation alternatives with model scales between 1 and 4096 are included in this section. The results for Publish-Subscribe are available in raw form in the [repository](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results).
 
+#### Model size
 
+The total size of the models for the different scales are visualized on [[Figure 1|Performance-evaluation#figure-1-model-size-for-client-server-scenario]]. The number of objects and references are measured after the execution of the transformation and include all three models (CPS, deployment and traceability). Note that both axes of the graph use logarithmic scale (power 2).
 
 ![Model size for Client-Server scenario](images/performance/clientserver-modelsize.png)
 
 ###### _Figure 1. Model size for Client-Server scenario_
+
+The number of objects reaches 1.4 million, while the number of references is more than 3.75 million in the largest model. The generator performs well in creating models with linear increase with scale.
+
+#### Runtime
 
 ![Runtime of 1st M2M transformation for Client-Server scenario](images/performance/clientserver-time-1stxform.png)
 
@@ -115,6 +121,8 @@ The results from the Client-Server scenario with 5 M2M transformation alternativ
 ![Runtime of modification and 2nd M2M transformation for Client-Server scenario](images/performance/clientserver-time-modify-2ndxform.png)
 
 ###### _Figure 3. Runtime of modification and 2nd M2M transformation for Client-Server scenario_
+
+#### Memory
 
 ![Memory after transformation for Client-Server scenario](images/performance/clientserver-memory.png)
 
