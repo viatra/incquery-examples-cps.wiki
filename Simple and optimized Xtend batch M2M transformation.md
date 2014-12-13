@@ -1,4 +1,3 @@
-# Simple batch M2M transformation
 This is a pure Xtend implementation for the example transformation described in [CPS to Deployment Transformation](https://github.com/IncQueryLabs/incquery-examples-cps/wiki/CPS-to-Deployment-Transformation).
 
 ## Introduction
