@@ -1,6 +1,6 @@
-### Initial results for M2M model transformations: [XForm_CS_PS_Performance.xlsx](https://github.com/IncQueryLabs/incquery-examples-cps/blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/XForm_CS_PS_Performance.xlsx)
+### Initial results for M2M model transformations: [XForm_CS_PS_Performance.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/XForm_CS_PS_Performance.xlsx)
 
-You can also find the results in CSV format [here](https://github.com/IncQueryLabs/incquery-examples-cps/blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/).
+You can also find the results in CSV format [here](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/).
 
 ***
 
