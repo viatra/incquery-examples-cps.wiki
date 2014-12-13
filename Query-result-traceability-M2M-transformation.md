@@ -4,7 +4,7 @@ This gives a short introduction on the incremental query result traceability m2m
 
 ## Introduction
 
-This transformation variant is closely related to the [Explicit Traceability] (https://github.com/IncQueryLabs/incquery-examples-cps/wiki/Explicity-traceability-M2M-transformation) variant. The concept of this transformation method is to write mostly simple EMF-IncQuery patterns using only the CPS model. 
+This transformation variant is closely related to the [Explicit Traceability] (https://github.com/IncQueryLabs/incquery-examples-cps/wiki/Explicity-traceability-M2M-transformation) variant. The concept of this transformation method is to use EMF-IncQuery patterns on the CPS model and react to changes in the match results by updating the deployment and traceability models incrementally. 
 
 ## How does it work
 
@@ -88,4 +88,4 @@ The implementation of the transformation can be found in the following class:
 
 ## Summary and comparison
 
-Compared to the Explicit Traceability version, the reduced pattern complexity of this transformation method allows more memory efficient transformation at the price of loosing the ability to start the transformation on an already existing, partially transformed model. The speed of the transformation is comparable to that of the Explicit Traceability, while it's memory consumption is more akin to the [Simple-Xtend-and-IncQuery-M2M-transformation](https://github.com/IncQueryLabs/incquery-examples-cps/wiki/Simple-Xtend-and-IncQuery-M2M-transformation) variant.
+Compared to the Explicit Traceability version, the reduced pattern complexity of this transformation method allows more memory efficient transformation at the price of loosing the ability to start the transformation on an already existing, partially transformed model. The speed of the transformation is comparable to that of the Explicit Traceability, while it's memory consumption is more akin to the [[Simple-Xtend-and-IncQuery-M2M-transformation]] variant.
