@@ -100,10 +100,23 @@ The memory usage is measured:
 
 ### Results
 
+The results from the Client-Server scenario with 5 M2M transformation alternatives with model scales between 1 and 4096 are included in this section. The results for Publish-Subscribe are available in raw form in the [repository](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results).
+
+
+
 ![Model size for Client-Server scenario](images/performance/clientserver-modelsize.png)
+
+###### _Figure 1. Model size for Client-Server scenario_
 
 ![Runtime of 1st M2M transformation for Client-Server scenario](images/performance/clientserver-time-1stxform.png)
 
+###### _Figure 2. Runtime of 1st M2M transformation for Client-Server scenario_
+
 ![Runtime of modification and 2nd M2M transformation for Client-Server scenario](images/performance/clientserver-time-modify-2ndxform.png)
 
+###### _Figure 3. Runtime of modification and 2nd M2M transformation for Client-Server scenario_
+
 ![Memory after transformation for Client-Server scenario](images/performance/clientserver-memory.png)
+
+###### _Figure 4. Memory after transformation for Client-Server scenario_
+
