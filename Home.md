@@ -62,7 +62,7 @@ The [[CPS-to-Deployment|CPS-to-Deployment-Transformation]] model-to-model transf
 The transformation creates deployment hosts for each CPS host instance, then creates deployment applications in these hosts for all application instances allocated to the corresponding CPS host. Next, the state machine of the application type for each mapped application instance is mapped to a deployment behaviour of the deployment application. This includes creating states and transitions as well, although the two metamodels represent state machines an behaviours in a slightly different way. Finally, transition actions are processed and trigger references are created between behaviour transitions if the model structure and the actions are set up in a given way ([Step 6. in the specification](CPS-to-Deployment-Transformation#rules)).
 
 Implemented batch alternatives:
-* [[Simple and optimized Xtend|Simple-batch-M2M-transformation]]
+* [[Simple and optimized Xtend|Simple-and-optimized-Xtend-batch-M2M-transformation]]
 * [[Xtend and EMF-IncQuery|Simple-Xtend-and-IncQuery-M2M-transformation]]
 
 Implemented incremental alternatives:
