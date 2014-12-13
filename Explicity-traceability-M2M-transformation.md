@@ -6,12 +6,12 @@ This transformation variant uses the [Event-driven Virtual Machine (EVM)](http:/
 
 ## How does it work
 
-For each type in the CPS metamodel, we create several rules for identifying their appearance, disappearance and optionally updates. The preconditions of these rules are defined by EMF-IncQuery patterns [cpsXformM2M.eiq](https://github.com/IncQueryLabs/incquery-examples-cps/blob/master/transformations/org.eclipse.incquery.examples.cps.xform.m2m.incr.expl/src/org/eclipse/incquery/examples/cps/xform/m2m/incr/expl/queries/cpsXformM2M.eiq) with the following naming convention:
+For each type in the CPS metamodel, we create several rules for identifying their appearance, disappearance and optionally updates. The preconditions of these rules are defined by EMF-IncQuery patterns [cpsXformM2M.eiq](../../blob/master/transformations/org.eclipse.incquery.examples.cps.xform.m2m.incr.expl/src/org/eclipse/incquery/examples/cps/xform/m2m/incr/expl/queries/cpsXformM2M.eiq) with the following naming convention:
 * **unmappedCPSElement**: match a _CPSElement_ (e.g. host instance) that has no corresponding trace
 * **monitoredCPSElement**: match a _CPSElement_ that has complete trace
 * **deletedDeploymentElement**: match a _DeploymentElement_ that has a trace, but the related CPS element does not exist
 
-The naming convention of [rules](https://github.com/IncQueryLabs/incquery-examples-cps/tree/master/transformations/org.eclipse.incquery.examples.cps.xform.m2m.incr.expl/src/org/eclipse/incquery/examples/cps/xform/m2m/incr/expl/rules) that use these patterns is the following:
+The naming convention of [rules](../../blob/master/transformations/org.eclipse.incquery.examples.cps.xform.m2m.incr.expl/src/org/eclipse/incquery/examples/cps/xform/m2m/incr/expl/rules) that use these patterns is the following:
 * **CPSElementMapping**: matches of _unmappedCPSElement_ pattern are processed to create corresponding elements in the deployment model (e.g. DeploymentApplication for ApplicationInstance) and the trace
 * **CPSElementUpdate**: matches of _monitoredCPSElement_ pattern are processed to monitor the _CPSElement_ and synchronize attribute changes (e.g. the IP of the host instance is changed)
 * **CPSElementRemoval**: matches of _deletedDeploymentElement_ pattern are processed to remove the corresponding elements from the deployment model and the trace
@@ -39,7 +39,7 @@ Triggers are found in the CPS model by EMF-IncQuery patterns that evaluate the a
 ### API
 
 The API of the transformation is the following class:
-`CPS2DeploymentTransformation.xtend` ([source](https://github.com/IncQueryLabs/incquery-examples-cps/blob/master/transformations/org.eclipse.incquery.examples.cps.xform.m2m.incr.expl/src/org/eclipse/incquery/examples/cps/xform/m2m/incr/expl/CPS2DeploymentTransformation.xtend))
+`CPS2DeploymentTransformation.xtend` ([source](../../blob/master/transformations/org.eclipse.incquery.examples.cps.xform.m2m.incr.expl/src/org/eclipse/incquery/examples/cps/xform/m2m/incr/expl/CPS2DeploymentTransformation.xtend))
 
 ### Usage example
 
