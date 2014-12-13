@@ -173,8 +173,6 @@ The total size of the source code for the different scales are visualized in [[F
 
 ![Code size for Client-Server scenario](images/performance/clientserver-m2t-codesize.png)
 
-
-
 ###### _Figure 5. Code size for Client-Server scenario_
 
 #### Runtime
