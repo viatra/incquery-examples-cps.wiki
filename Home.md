@@ -1,18 +1,6 @@
 **Welcome to the EMF-IncQuery CPS Demonstrator wiki!**
 
-Quick links to wiki content (use the sidebar on the right on any page):
-* [[Source and target domains|Domains]]
-* [[CPS Model Generator|Model-Generator]]
-* Model-to-model transformation
-  * [[Specification of the CPS to Deployment Transformation|CPS-to-Deployment-Transformation]]
-  * [[Alternative transformation methods|Alternative-transformation-methods]]
-* Model-to-text transfromation
-  * [[Deployment Code Generation|Code-Generator-(Distributed-realization,-Xtend-templates)]]
-* EMF-IncQuery extensions:
-  * [[Query-based features|QueryBasedFeatures]]
-  * [[Live validation|Live-Validation]]
-  * [[Incremental model views|Incremental-Viewers]]
-* [[Performance Evaluation|Performance-evaluation]]
+Use the sidebar on the right of any page to quickly navigate the wiki.
 
 ## Overview
 
