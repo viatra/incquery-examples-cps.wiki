@@ -12,3 +12,4 @@
   * [[Query-based features|QueryBasedFeatures]]
   * [[Live validation|Live-Validation]]
   * [[Incremental model views|Incremental-Viewers]]
+* [[Performance evaluation|Performance-Evaluation]]
