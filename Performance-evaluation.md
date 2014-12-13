@@ -157,4 +157,16 @@ The results presented in this section can be used as an initial evaluation of se
 
 ### Results
 
+![Code size for Client-Server scenario](images/performance/clientserver-m2t-codesize.png)
+
+###### _Figure 7. Code size for Client-Server scenario_
+
+![Code generation runtime for Client-Server scenario](images/performance/clientserver-m2t-time.png)
+
+###### _Figure 7. Code generation runtime for Client-Server scenario_
+
+![Memory after code generation for Client-Server scenario](images/performance/clientserver-m2t-memory.png)
+
+###### _Figure 7. Memory after code generation for Client-Server scenario_
+
 ### Summary
