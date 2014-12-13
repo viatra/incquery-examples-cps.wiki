@@ -1,11 +1,12 @@
+The `xform.m2m.tests` project specifies a high number of test cases that are independent of transformation implementations and are created for allowing Test Driven Development of transformations based on the specification.
 
-The `xform.m2m.tests` projects specifies a high number of test cases that are independent of transformation implementations and are created for allowing Test Driven Development of transformations based on the specification.
+## Technical details
 
-## Run the tests
+### Run the tests
 
 Simply right-click on the `xform.m2m.tests` project and select `Run as... -> JUnit Plugin Test`.
 
-## Test case structure
+### Test case structure
 
 All specification related tests extend the `CPS2DepTest` class, which defines some extension fields:
 
@@ -44,7 +45,7 @@ def hostIncremental() {
 }
 ```
 
-## Test with existing input model
+### Test with existing input model
 
 If you would like to test the transformation on your own input CPS model, take a look at the `specificInputModel` test case in `InstanceModelTest.xtend` in the `<cps>.xform.m2m.tests.integration` package.
 
