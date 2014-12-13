@@ -194,3 +194,5 @@ The steady-state memory usage after the execution of the code generation is show
 ###### _Figure 7. Memory after code generation for Client-Server scenario_
 
 ### Summary
+
+#### [[Top|Performance-evaluation]]
