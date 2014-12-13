@@ -1,7 +1,15 @@
-## Initial results
+## Contents
 
-#### M2M transformations: [XForm_CS_PS_Performance.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/XForm_CS_PS_Performance.xlsx)
-#### M2T transformation: [CodeGenerator_ClientServer.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/CodeGenerator_ClientServer.xlsx), [CodeGenerator_PublishSubscribe.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/CodeGenerator_PublishSubscribe.xlsx)
+#### CPS Model Generator
+* Go to [[evaluation|Performance-evaluation#generator-performance]] section
+
+#### M2M transformations
+* Go to [[evaluation|Performance-evaluation#m2m-transformation-performance]] section
+* Raw results: [XForm_CS_PS_Performance.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/XForm_CS_PS_Performance.xlsx)
+
+#### M2T transformation:
+* Go to [[evaluation|Performance-evaluation#m2t-transformation-performance]] section
+* Raw results [CodeGenerator_ClientServer.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/CodeGenerator_ClientServer.xlsx), [CodeGenerator_PublishSubscribe.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/CodeGenerator_PublishSubscribe.xlsx)
 
 ##### You can also find the results in CSV format [here](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results).
 
@@ -157,19 +165,29 @@ For the [[code generation|Code-Generator-(Distributed-realization,-Xtend-templat
 
 ### Results
 
+We have measured the performance of the code generation for the deployment model in the Client-Server scenario for model scales 8-1024. 
+
+#### Code size
+
 The total size of the source code for the different scales are visualized in [[Figure 5|Performance-evaluation#figure-5-code-size-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2) and the number of characters is shown in thousands.
 
 ![Code size for Client-Server scenario](images/performance/clientserver-m2t-codesize.png)
 
+
+
 ###### _Figure 5. Code size for Client-Server scenario_
 
-The runtime of the code generation for the different model scales is shown in [[Figure 6|Performance-evaluation#figure-6-code-generation-runtime-for-client-server-scenario]].
+#### Runtime
+
+The runtime of the code generation for the different model scales is shown in [[Figure 6|Performance-evaluation#figure-6-code-generation-runtime-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2).
 
 ![Code generation runtime for Client-Server scenario](images/performance/clientserver-m2t-time.png)
 
 ###### _Figure 6. Code generation runtime for Client-Server scenario_
 
-The steady-state memory usage after the execution of the code generation is shown in [[Figure 7|Performance-evaluation#figure-7-memory-after-code-generation-for-client-server-scenario]]. 
+#### Memory
+
+The steady-state memory usage after the execution of the code generation is shown in [[Figure 7|Performance-evaluation#figure-7-memory-after-code-generation-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2).
 
 ![Memory after code generation for Client-Server scenario](images/performance/clientserver-m2t-memory.png)
 
