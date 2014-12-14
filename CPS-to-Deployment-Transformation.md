@@ -1,15 +1,16 @@
-# Specification
+## Specification
 
-## Input
+The specification of the CPS-to-Deployment M2M transformation describes what is expected from any [[implementation variant|Alternative-transformation-methods]].
+### Input
 
-* Cyber Physical System model
+* [[Cyber Physical System|Domains#cyber-physical-system]] instance model
 
-## Output
+### Output
 
-* Deployment model
-* Traceability model between the CPS and Deployment models
+* [[Deployment|Domains#deployment]] instance model
+* [[Traceability|Domains#traceability]] instance model between the CPS and Deployment instance models
 
-## Rules
+### Rules
 
 1. **Host mapping:** All host instances in the CPS are transformed into deployment hosts.
   * The IP address of the host instance is copied to the deployment model.
@@ -35,6 +36,6 @@
       1. `H1` and `H2` may be the same
       1. `H2` is included in the set of values of `communicatesWith` in `H1`
 
-# Testing
+## Testing
 
-See [[CPS-to-Deployment Unit Tests|CPS-to-Deployment-Unit-Tests]]
+We provide [[unit tests|CPS-to-Deployment-Unit-Tests]] that are defined based on this specification and can test the correctness of any transformation variant.
