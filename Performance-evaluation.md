@@ -172,10 +172,10 @@ We have measured the performance of the code generation for the deployment model
 The total size of the source code for the different scales are visualized in [[Figure 5|Performance-evaluation#figure-5-code-size-for-client-server-scenario]]. Note that both axes of the graphs use logarithmic scale (power 2) and the number of characters is shown in thousands.
 
 ![Code size for Client-Server scenario](images/performance/clientserver-m2t-codesize.png)
-
-The graph shows that the size of the generated code also increases linearly, similarly to the model size in the M2M transformation.
  
 ###### _Figure 5. Code size for Client-Server scenario_
+
+The graph shows that the size of the generated code also increases linearly, similarly to the model size in the M2M transformation.
 
 #### Runtime
 
@@ -183,9 +183,9 @@ The runtime of the code generation for the different model scales is shown in [[
 
 ![Code generation runtime for Client-Server scenario](images/performance/clientserver-m2t-time.png)
 
-Since there is only one implementation, there is no real comparison to make yet. However, compared to the runtime of the transformation, the time to generate the source code is minor.
-
 ###### _Figure 6. Code generation runtime for Client-Server scenario_
+
+Since there is only one implementation, there is no real comparison to make yet. However, compared to the runtime of the transformation, the time to generate the source code is minor.
 
 #### Memory
 
@@ -195,5 +195,8 @@ The steady-state memory usage after the execution of the code generation is show
 
 ###### _Figure 7. Memory after code generation for Client-Server scenario_
 
+The memory usage of the code generator is less than the M2M transformation since it uses fewer queries and those are focused on the deployment model only.
+
 ### Summary
 
+Theses measurements already show that the source code generation is feasible, but the evaluation of other variants are necessary in the future.
