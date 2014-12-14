@@ -1,5 +1,15 @@
 The `xform.m2m.tests` project specifies a high number of test cases that are independent of transformation implementations and are created for allowing Test Driven Development of transformations based on the specification.
 
+The tests are grouped together into classes following the rules found in the specification of the [[CPS-to-Deployment|CPS-to-Deployment-Transformation]] transformation:
+* HostMappingTest
+* ApplicationMappingTest
+* StateMachineMappingTest
+* StateMappingTest
+* TransitionMappingTest
+* ActionMappingTest
+
+In addition, the `TransformationApiTest` class ensures that all variants behave the same way for incorrect input parameters, while the `WrapperTest` class can contain additional tests for specific transformation variant wrappers.
+
 ## Technical details
 
 ### Run the tests
