@@ -2,9 +2,56 @@ The PlanExecutor is a simple workflow engine which is able to execute plans. The
 
 ![PlanExecutor](images/planexecutor.png)
 
+## Building blocks
+
+### Fragment
+
+The fragment represents the artefact that the executor is operating on. In the [[CPS model generator|CPS-Model-Generator]], the fragment refers to the CPS instance model that is built. The fragment is introduced as a type parameter to ensure that operations can call the methods in a type-safe way on the fragment object.
+
+### Initializer
+
+The initializer is responsible for creating an initial fragment object at the start of the execution. This approach allows the creation of the initializer object without performing possible expensive processing for creating the fragment before it is required.
+
+```xtend
+interface Initializer<FragmentType> {
+	def FragmentType getInitialFragment();
+}
+```
+
+### Operation
+
+Operations are defined for a given fragment type and are executed as part of phases. The same operation implementation may be used in multiple phases. The operation receives the fragment object as a parameter when it is executed.
+
+```xtend
+interface IOperation<FragmentType> {
+	def boolean execute(FragmentType fragment);
+}
+```
+
+### Phase
+
+Phases represent standalone execution steps that define a list of operations on the same fragment type. The phase receives the fragment object as a parameter when assembling the operations, which means that the operation list can be dependent of the current state of the fragment.
+
+```xtend
+interface IPhase<FragmentType> {
+	def Iterable<IOperation<FragmentType>> getOperations(FragmentType fragment);
+}
+```
+
+### Plan
+
+The plan is created by adding phases that were already prepared by the same fragment. During the execution, the list of phases are requested by the executor.
+
+```xtend
+interface IPlan<FragmentType> {
+	def void addPhase(IPhase<FragmentType> phase);
+	def Iterable<IPhase<FragmentType>> getPhases();
+}
+```
+
 ## Technical details
 
-First step is to creat custom implementations of `IPlan`, `IPhase`, `IOperation`, `Initializer` interfaces and create the `Fragment` type like in the followings.
+First step is to create custom implementations of `IPlan`, `IPhase`, `IOperation`, `Initializer` interfaces and create the `Fragment` type like in the followings.
 
 **MyFragment**:
 ```xtend
