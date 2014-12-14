@@ -1,6 +1,6 @@
-# Description
 The model generator component is able to generate `CyberPhysicalSystem` models with the specified properties.
 The generator is built on top of the [[PlanExecutor|Plan-Executor]] and implements specific plans, phases, operations, initializer and fragment objects. The generation process is based on pseudo-random actions which means the output is deterministic according to the input parameters.
+
 ![ModelGenerator](images/modelgenerator.png)
 
 Preferences of the model are declared in `ICPSConstraints` objects. The following constraints are available: 
@@ -25,8 +25,10 @@ Preferences of the model are declared in `ICPSConstraints` objects. The followin
 
 * Number of the available signals is specified with Min-Max value
 
-# Plan
+## CPS model generation plan
+
 ![Plan of the CPS model generation](images/plan.png)
+
 The CPS plan consists of seven phases and eight operations.
 
 * Prepare: prepare the IncQueryEngine
@@ -37,7 +39,8 @@ The CPS plan consists of seven phases and eight operations.
 * Allocations: Allocate `ApplicationInstances` to `HostInstances`
 * Actions: Generate actions to `Transitions`
 
-# Basic Usage
+## Usage example
+
 First, the `ICPSConstraints` interface shall be implemented.
 ```xtend
 class SimpleCPSConstraints implements ICPSConstraints {
