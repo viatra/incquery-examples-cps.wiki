@@ -27,9 +27,12 @@ The rules used for monitoring:
 The implementation class for the monitor is the ```org.eclipse.incquery.examples.cps.xform.m2t.DeploymentChangeMonitor``` Java class. To use it, an IncQueryEngine and a Deployment needed. 
 ```
 engine = IncQueryEngine.on(deployment);
-monitor = new DeploymentChangeMonitor();
-monitor.startMonitoring(deployment,engine);
+monitor = new DeploymentChangeMonitor(deployment,engine);
+monitor.startMonitoring();
 ```
-To get the change detlas a DeploymentChangeDelta DTO is returned by the getDeltaSinceLastCheckpoint() method of the monitor.
+To get the change detlas a DeploymentChangeDelta DTO is returned by the getDeltaSinceLastCheckpoint() method of the monitor. This DTO also contains the information about the old names/IDs required for identifying the previously generated files that are to be deleted. This is in a map, that can be queried and used like in the code shown below:
+```
+String oldId = monitor.deltaSinceLastCheckpoint.oldNamesForDeletion.get(deploymentElement);
+```
 
 To create a checkpoint in order to start collecting deltas to new empty collections the createCheckpoint() method can be used. This also returns a DeploymentChangeDelta containing all changes between the last two checkpoints.
