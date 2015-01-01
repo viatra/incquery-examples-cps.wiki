@@ -13,3 +13,4 @@
   * [[Query-based features|QueryBasedFeatures]]
   * [[Live validation|Live-Validation]]
   * [[Incremental model views|Incremental-Viewers]]
+* [[Contributor's Guide|Contributor-Guide]]
