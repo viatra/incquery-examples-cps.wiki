@@ -54,7 +54,7 @@ Implemented batch alternatives:
 * [[Xtend and EMF-IncQuery|Simple-Xtend-and-IncQuery-M2M-transformation]]
 
 Implemented incremental alternatives:
-* [[Explicit traceability|Explicity-traceability-M2M-transformation]]
+* [[Explicit traceability|Explicit-traceability-M2M-transformation]]
 * [[Query result bookmarking|Query-result-traceability-M2M-transformation]]
 
 ### Deployment Code Generation
@@ -86,6 +86,6 @@ The main goal of the demonstrator is to provide a good case study for the [[perf
 Main findings based on the evaluation:
 * The [[simple Xtend batch transformation|Simple-and-optimized-Xtend-batch-M2M-transformation]] is faster on small models, but even its [[optimized|Simple-and-optimized-Xtend-batch-M2M-transformation#optimized-batch-m2m-transformation]] variant cannot handle larger models effectively.
 * The [[Xtend and EMF-IncQuery batch transformation|Simple-Xtend-and-IncQuery-M2M-transformation]] is the fastest as a batch transformation and requires less memory than other EMF-IncQuery based variants, since it only matches on the CPS model which does not change during the transformation.
-* While both the [[explicit traceability|Explicity-traceability-M2M-transformation]] and [[query result bookmarking|Query-result-traceability-M2M-transformation]] incremental transformations take longer time to execute the transformation the first time, they are able to follow CPS model changes and synchronize the deployment model incrementally.
+* While both the [[explicit traceability|Explicit-traceability-M2M-transformation]] and [[query result bookmarking|Query-result-traceability-M2M-transformation]] incremental transformations take longer time to execute the transformation the first time, they are able to follow CPS model changes and synchronize the deployment model incrementally.
 * The explicit traceability variant consumes more memory than the other variants, since it works with complex patterns that are evaluated on the traceability and deployment model as well. In addition, this variant can be started with an existing partially transformed CPS model and only the required changes will be synchronized.
 * The query result bookmarking variant consumes similar amount of memory as the batch EMF-IncQuery variant, with the added advantage that it works incrementally by watching query result changes. However, it can only work correctly if the CPS models are only modified when the transformation is running and the deployment and traceability models are not modified.
