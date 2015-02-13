@@ -25,7 +25,7 @@ For the incremental alternatives, a differentiating factor is the method to iden
  * dirty: EMF adapter/IQBase
 1. Explicit traceability (`id = incr.expl`)
  * dirty: traceability model state
- * Details at [[Explicity-traceability-M2M-transformation]]
+ * Details at [[Explicit-traceability-M2M-transformation]]
 1. Query result traceability (`id = incr.qrt`)
  * dirty: query result bookmarking, traceability saved in deltamonitor
  * Details at [[Query-result-traceability-M2M-transformation]]
