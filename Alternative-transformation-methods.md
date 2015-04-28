@@ -17,7 +17,7 @@ These implementations will be created under the [transformations](https://github
 1. Xtend + EMF-IncQuery (`id = batch.eiq`)
   * Details at [[Simple-Xtend-and-IncQuery-M2M-transformation]]
 1. VIATRA Batch API (`id = batch.viatra`)
-  * Using [Batch Transformations and Statements API](http://wiki.eclipse.org/VIATRA2/EMF/Transformation_API)
+  * Using [Batch Transformations and Statements API](http://wiki.eclipse.org/VIATRA/Transformation_API)
 
 #### Incremental
 
@@ -36,7 +36,7 @@ For the incremental alternatives, a differentiating factor is the method to iden
  * advanced: notifications independent of source model, transformation may run in background
 1. Change-driven transformations  (`id = incr.cdt`)
  * dirty: EVM activation life-cycle
-1. VIATRA EMF-based [transformation API](http://wiki.eclipse.org/VIATRA2/EMF/Transformation_API)  (`id = incr.viatra`)
+1. VIATRA EMF-based [transformation API](http://wiki.eclipse.org/VIATRA/Transformation_API)  (`id = incr.viatra`)
 
 ### Summary
 
