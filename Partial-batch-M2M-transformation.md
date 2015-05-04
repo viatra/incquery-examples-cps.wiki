@@ -36,5 +36,8 @@ The EMF-IncQuery query definitions used for the transformation of the model elem
  * gets all transitions that are outgoing transitions of a state
  * based on the matches of this pattern behavior transitions and triggers between them are created
 
+##Handling of 1-to-n mappings
+The 1-to-n mappings are handled within a separate method called `addTraceOneToN`. This is required for transforming state machines, states and transitions. Deletions occur, then the corresponding mappings are found using an IncQuery matcher, then removed by hand.
+ 
 ##Summary
 This transformation has almost the same memory footprint as the batch IncQuery transformation. The first transformation time is about the same, however, the time needed to transform the changes in the initial model is half the time needed for the batch IncQuery.
