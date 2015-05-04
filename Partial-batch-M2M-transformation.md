@@ -13,25 +13,31 @@ This transformation uses the Event-driven Virtual Machine (EVM) feature of EMF-I
 The EMF-IncQuery query definitions used for the transformation of the model elements are detailed below.
 
 * hostInstances
+
 ** finds all host instances who have host type assigned
 ** used for transforming host instances to deployment hosts
 
 * appTypes
+
 ** returns all application types in the cyber physical system model
 ** used for creating behaviors for deployment applications of certain types
 
 * appInstances
+
 ** finds all application instance which have application type
 ** used for creating deployment applications
 
 * stateMachines
+
 ** gets the state machines assigned to any application type
 ** used for creating behaviors of deployment applicaitons
 
 * states
+
 ** returns states that are part of a state machine
 ** used for the creation of deployment behavior states
 
 * transitions
+
 ** gets all transitions that are outgoing transitions of a state
 ** based on the matches of this pattern behavior transitions and triggers between them are created
