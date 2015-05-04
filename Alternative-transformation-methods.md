@@ -34,6 +34,7 @@ For the incremental alternatives, a differentiating factor is the method to iden
 1. Partial batch transformation (`id = incr.aggr`)
  * dirty: consider query results as notifications/events, low level change aggregation (transform bigger parts)
  * advanced: notifications independent of source model, transformation may run in background
+ * Details at [[Partial-batch-M2M-transformation]]
 1. Change-driven transformations  (`id = incr.cdt`)
  * dirty: EVM activation life-cycle
 1. VIATRA EMF-based [transformation API](http://wiki.eclipse.org/VIATRA/Transformation_API)  (`id = incr.viatra`)
