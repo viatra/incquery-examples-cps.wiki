@@ -1,7 +1,7 @@
 This is a pure Xtend implementation for the example transformation described in [CPS to Deployment Transformation](https://github.com/IncQueryLabs/incquery-examples-cps/wiki/CPS-to-Deployment-Transformation).
 
 ## Introduction
-The basic idea for the batch transformations - both for the simple and optimized versions - is to programmatically traverse the model that is to be transformed and apply the all transformation rules where they are applicable. Model traversal is done by using only basic language concepts and without using any advanced technologies or complex frameworks.
+The basic idea for the batch transformations - both for the simple and optimized versions - is to programmatically traverse the model that is to be transformed and apply all the transformation rules where they are applicable. Model traversal is done by using only basic language concepts and without using any advanced technologies or complex frameworks.
 
 ## How does it work
 The basic concept of this batched transformation is to transform a CPS model to a complete deployment model. This solution doesn't support incremental transformation, only the whole model can be transformed, and it uses the following steps:
