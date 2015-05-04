@@ -8,7 +8,30 @@ The partial batch transformation performs an initial, complete transformation fo
 
 ##How does it work
 
-This transformation uses the Event-driven Virtual Machine (EVM) feature of the EMF-IncQuery. Registrations of changes are triggered by an appearing or disappearing EMF-IncQuery pattern match. Based on the appearance, disappearance or update of a model element since the last transformation, actions are to be taken when the transformation is initiated again.
+This transformation uses the Event-driven Virtual Machine (EVM) feature of EMF-IncQuery. Registrations of changes are triggered by an appearing or disappearing EMF-IncQuery pattern match. Based on the appearance, disappearance or update of a model element since the last transformation, actions are to be taken when the transformation is initiated again.
 
-The EMF-IncQuery query definitions of the transformation for the model elements are detailed below.
+The EMF-IncQuery query definitions used for the transformation of the model elements are detailed below.
 
+* hostInstances
+** finds all host instances who have host type assigned
+** used for transforming host instances to deployment hosts
+
+* appTypes
+** returns all application types in the cyber physical system model
+** used for creating behaviors for deployment applications of certain types
+
+* appInstances
+** finds all application instance which have application type
+** used for creating deployment applications
+
+* stateMachines
+** gets the state machines assigned to any application type
+** used for creating behaviors of deployment applicaitons
+
+* states
+** returns states that are part of a state machine
+** used for the creation of deployment behavior states
+
+* transitions
+** gets all transitions that are outgoing transitions of a state
+** based on the matches of this pattern behavior transitions and triggers between them are created
