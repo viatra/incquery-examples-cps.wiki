@@ -8,3 +8,7 @@ The partial batch transformation performs an initial, complete transformation fo
 
 ##How does it work
 
+This transformation uses the Event-driven Virtual Machine (EVM) feature of the EMF-IncQuery. Registrations of changes are triggered by an appearing or disappearing EMF-IncQuery pattern match. Based on the appearance, disappearance or update of a model element since the last transformation, actions are to be taken when the transformation is initiated again.
+
+The EMF-IncQuery query definitions of the transformation for the model elements are detailed below.
+
