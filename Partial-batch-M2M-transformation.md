@@ -4,7 +4,7 @@ This page provides a summary for the partial batch transformation.
 
 ##Introduction
 
-The partial batch transformation performs an initial, complete transformation for the model. Then, the changes of the source CyberPhysicalSystem model are traced and collected using a change monitor. From the collected changes in source cyber physical system model the transformation - when run again - modifies only the corresponding parts of the deployment model, this way dramatically reducing re-transformation time if the source model contains changes.
+The partial batch transformation performs an initial, complete transformation for the model, which is basically the simple EMF-IncQuery solution described in [Simple Xtend and IncQuery M2M-transformation](https://github.com/IncQueryLabs/incquery-examples-cps/wiki/Simple-Xtend-and-IncQuery-M2M-transformation). Then, the changes of the source CyberPhysicalSystem model are traced and collected using a change monitor. From the collected changes in source cyber physical system model the transformation - when run again - modifies only the corresponding parts of the deployment model, this way dramatically reducing re-transformation time if the source model contains changes.
 
 ##How does it work
 
