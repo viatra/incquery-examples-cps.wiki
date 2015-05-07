@@ -1,4 +1,4 @@
-#VIATRA Transformation API based QRT MTM Transformation
+#VIATRA transformation API based QRT MTM transformation
 
 This gives a short introduction on the QRT transformation variant that uses the VIATRA transformation API to define its transformation rules.
 
