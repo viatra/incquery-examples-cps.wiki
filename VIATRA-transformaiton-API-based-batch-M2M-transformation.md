@@ -19,24 +19,35 @@ In this variant the transformation steps are executed in the following order:
     * Create a new DeploymentBehavior in the deployment model representing the matched StateMachine for the ApplicationInstance specified by the pattern. This happens for every ApplicationInstance with a type that defines the StateMachine. Add DeploymentBehavior to proper trace in traceability. If it does not exist, create it.
     * Related patterns:
         * _appInstanceWithStateMachine_
+        * _applicationInstance_
         * _cps2depTrace_
 1. Transformation of the states of the state machines
-    * 
+    * Create a new BehaviorState in the deployment model representing the matched State for the ApplicationInstance specified by the pattern. This happens for every ApplicationInstance with a type that defines the StateMachine containing the State. Set the DeploymentBehavior's current state to the created BehaviorState if the original State was an initial state of it's state machine. Add BehaviorState to proper trace in traceability. If it does not exist, create it.
     * Related patterns:
         * _state_
+        * _appInstanceWithStateMachine_
+        * _applicationInstance_
         * _cps2depTrace_
 1. Transformation of the transitions of the state machines
-    * 
+    * Create a new BehaviorTransition in the deployment model representing the matched State for the ApplicationInstance specified by the pattern. This happens for every ApplicationInstance with a type that defines the StateMachine containing the State containing the Transition. Add BehaviorTransition to proper trace in traceability. If it does not exist, create it.
     * Related patterns:
         * _transition_
+        * _state_
+        * _appInstanceWithStateMachine_
+        * _applicationInstance_
         * _cps2depTrace_
 1. Transformation of actions of the transitions
+    * Set the trigger between the BehaviorTransitions representing the matched Transitions.
     * Related patterns:
         * _action_
         * _sendAction_
         * _waitAction_
         * _actionPair_
         * _reachableHosts_
+        * _transition_
+        * _state_
+        * _appInstanceWithStateMachine_
+        * _applicationInstance_
         * _cps2depTrace_
 
 ## Handling of 1-to-n mappings
