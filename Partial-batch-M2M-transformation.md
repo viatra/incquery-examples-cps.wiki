@@ -4,7 +4,7 @@ This page provides a summary for the partial batch transformation.
 
 ##Introduction
 
-The partial batch transformation performs an initial, complete transformation for the model. Then, the changes of the source CyberPhysicalSystem model are traced and collected using a change monitor. Upon re-transforming the model, the transformation runs for only the changed parts of the model.
+The partial batch transformation performs an initial, complete transformation for the model. Then, the changes of the source CyberPhysicalSystem model are traced and collected using a change monitor. From the collected changes in source cyber physical system model the transformation - when run again - modifies only the corresponding parts of the deployment model, this way dramatically reducing re-transformation time if the source model contains changes.
 
 ##How does it work
 
@@ -13,31 +13,31 @@ This transformation uses the Event-driven Virtual Machine (EVM) feature of EMF-I
 The EMF-IncQuery query definitions used for the transformation of the model elements are detailed below.
 
 * *hostInstances*
- * finds all host instances who have host type assigned
- * used for transforming host instances to deployment hosts
-
-* *appTypes*
- * returns all application types in the cyber physical system model
- * used for creating behaviors for deployment applications of certain types
+ * Finds all host instances who have host type assigned.
+ * Used for transforming host instances to deployment hosts. The attribute values are obtained from the host instance object.
 
 * *appInstances*
- * finds all application instance which have application type
- * used for creating deployment applications
+ * Finds all application instance which have application type.
+ * Used for creating deployment applications.
+
+* *appTypes*
+ * Returns all application types in the cyber physical system model.
+ * Used for determining the state machine application based on the type. The state machine is transformed to a behavior using the rule assigned to the `stateMachines` pattern.
 
 * *stateMachines*
- * gets the state machines assigned to any application type
- * used for creating behaviors of deployment applicaitons
+ * Gets the state machines assigned to any application type.
+ * Used for creating behaviors of deployment applications.
 
 * *states*
- * returns states that are part of a state machine
- * used for the creation of deployment behavior states
+ * Returns states that are part of a given state machine.
+ * Used for the creation of deployment behavior states within a behavior.
 
 * *transitions*
- * gets all transitions that are outgoing transitions of a state
- * based on the matches of this pattern behavior transitions and triggers between them are created
+ * Gets all transitions that are outgoing transitions of a state.
+ * Based on the matches of this pattern behavior transitions and triggers between them are created.
 
 ##Handling of 1-to-n mappings
-The 1-to-n mappings are handled within a separate method called `addTraceOneToN`. This is required for transforming state machines, states and transitions. Deletions occur, then the corresponding mappings are found using an IncQuery matcher, then removed by hand.
+The 1-to-n mappings are handled within a separate method called `addTraceOneToN`. This is required for transforming state machines, states and transitions. When deletions occur in the source model, then the corresponding mappings are found using an IncQuery matcher, then removed by hand from the mappings.
  
 ## Class of the transformation
 The implementation of the transformation can be found in the following class:
