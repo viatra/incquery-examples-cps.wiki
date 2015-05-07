@@ -39,5 +39,9 @@ The EMF-IncQuery query definitions used for the transformation of the model elem
 ##Handling of 1-to-n mappings
 The 1-to-n mappings are handled within a separate method called `addTraceOneToN`. This is required for transforming state machines, states and transitions. Deletions occur, then the corresponding mappings are found using an IncQuery matcher, then removed by hand.
  
+## Class of the transformation
+The implementation of the transformation can be found in the following class:
+`CPS2DeploymentPartialBatchTransformationEiq.xtend`, which is located in the `org.eclipse.incquery.examples.cps.xform.m2m.incr.aggr` package.
+
 ##Summary
 This transformation has almost the same memory footprint as the batch IncQuery transformation. The first transformation time is about the same, however, the time needed to transform the changes in the initial model is half the time needed for the batch IncQuery.
