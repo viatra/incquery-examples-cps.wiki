@@ -81,7 +81,7 @@ Each component is tested independently with their own set of **unit tests**, whi
 
 ### Performance evaluation
 
-The main goal of the demonstrator is to provide a good case study for the [[performance evaluation|Performance-evaluation]] of different implementations of the same transformation specification. Our **measurement strategy** is based on long years of experience with [benchmarking](https://github.com/FTSRG/trainbenchmark-core) model-driven applications. The measurements are performed as a series of steps, with the **runtime** and post-step **memory consumption** recorded for each step.
+The main goal of the demonstrator is to provide a good case study for the [[performance evaluation|Performance-evaluation]] of different implementations of the same transformation specification. Our **measurement strategy** is based on long years of experience with [benchmarking](https://github.com/FTSRG/trainbenchmark-core) model-driven applications. The measurements are performed as a series of steps, with the **runtime** and post-step **memory consumption** recorded for each step. In some test-cases [MONDO-SAM](https://github.com/FTSRG/mondo-sam) can be used for automated performance-reporting. For details see the [[Performance reporting with MONDO-SAM|Performance-reporting-with-MONDO-SAM]] page.
 
 Main findings based on the evaluation:
 * The [[simple Xtend batch transformation|Simple-and-optimized-Xtend-batch-M2M-transformation]] is faster on small models, but even its [[optimized|Simple-and-optimized-Xtend-batch-M2M-transformation#optimized-batch-m2m-transformation]] variant cannot handle larger models effectively.
