@@ -9,6 +9,7 @@
 * M2T: [[Code Generation|Code-Generator-(Distributed-realization,-Xtend-templates)]]
   * [[Change monitor|Deployment-change-monitor]]
 * [[Performance evaluation|Performance-Evaluation]]
+  * [[Performance reporting with MONDO-SAM|Performance-reporting-with-MONDO-SAM]]
 * Addons using EMF-IncQuery:
   * [[Query-based features|QueryBasedFeatures]]
   * [[Live validation|Live-Validation]]
