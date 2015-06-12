@@ -19,7 +19,8 @@
       -s {path of the directory containing the input json files}
       
 ## Running the shiny application:
-  * Open an R session in the `mondo-sam/reporting/shiny/` directory and run
+  * Open a command prompt in the `mondo-sam/reporting/` directory and run
+    * `R`
     * `library(shiny)`
     * `runApp("shiny")`
   * The shiny application should open in the default browser
