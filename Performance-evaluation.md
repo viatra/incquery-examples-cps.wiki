@@ -5,13 +5,13 @@
 
 #### M2M transformations
 * Go to [[evaluation|Performance-evaluation#m2m-transformation-performance]] section
-* Raw results: [XForm_CS_PS_Performance.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/XForm_CS_PS_Performance.xlsx)
+* Raw results: [XForm_CS_PS_Performance.xlsx](../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/XForm_CS_PS_Performance.xlsx)
 
 #### M2T transformation:
 * Go to [[evaluation|Performance-evaluation#m2t-transformation-performance]] section
-* Raw results [CodeGenerator_ClientServer.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/CodeGenerator_ClientServer.xlsx), [CodeGenerator_PublishSubscribe.xlsx](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/CodeGenerator_PublishSubscribe.xlsx)
+* Raw results [CodeGenerator_ClientServer.xlsx](../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/CodeGenerator_ClientServer.xlsx), [CodeGenerator_PublishSubscribe.xlsx](../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/CodeGenerator_PublishSubscribe.xlsx)
 
-##### You can also find the results in CSV format [here](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/).
+##### You can also find the results in CSV format [here](../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/).
 
 ***
 
@@ -111,7 +111,7 @@ The memory usage is measured:
 
 ### Results
 
-The results from the Client-Server scenario with 5 M2M transformation alternatives with model scales between 1 and 4096 are included in this section. The results for Publish-Subscribe are available in raw form in the [repository](../../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/).
+The results from the Client-Server scenario with 5 M2M transformation alternatives with model scales between 1 and 4096 are included in this section. The results for Publish-Subscribe are available in raw form in the [repository](../blob/master/tests/org.eclipse.incquery.examples.cps.performance.tests/results/archive/).
 
 #### Model size
 
