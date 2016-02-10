@@ -70,7 +70,7 @@ class SimpleCPSConstraints implements ICPSConstraints {
 	override getApplicationClasses() {
 		val firstAppClassAllocations = new HashMap();
 		firstAppClassAllocations.put(hostClass, 1);
-                firstAppClassAllocations.put(hostClass2, 2);
+		firstAppClassAllocations.put(hostClass2, 2);
 
 		#[
 			new AppClass(
