@@ -42,4 +42,4 @@ For the incremental alternatives, a differentiating factor is the method to iden
 
 ### Summary
 
-We currently implemented 8 different variants (if you know EMF-IncQuery well you may argue that the LS based should be considered as a separate one :-) ) for this transformation and in the future might add some additional ones built on our technology stack. However, we would like to invite variants using other transformation tools. Since the demonstrator is open source, this may involve users of other tools or even submitted as a case to the [Transformation Tool Contest](http://www.transformation-tool-contest.eu/).
+We currently implemented the above mentioned different variants (if you know EMF-IncQuery well you may argue that the LS based should be considered as a separate one :-) ) for this transformation and in the future might add some additional ones built on our technology stack. However, we would like to invite variants using other transformation tools. Since the demonstrator is open source, this may involve users of other tools or even submitted as a case to the [Transformation Tool Contest](http://www.transformation-tool-contest.eu/).
