@@ -17,7 +17,7 @@ These implementations will be created under the [transformations](https://github
 1. Xtend + EMF-IncQuery (`id = batch.eiq`)
   * Details at [[Simple-Xtend-and-IncQuery-M2M-transformation]]
 1. VIATRA Batch API (`id = batch.viatra`)
-  * Details at [[VIATRA-transformaiton-API-based-batch-M2M-transformation]]
+  * Details at [[VIATRA-transformation-API-based-batch-M2M-transformation]]
 
 #### Incremental
 
