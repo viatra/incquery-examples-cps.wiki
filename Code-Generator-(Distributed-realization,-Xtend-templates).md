@@ -20,8 +20,9 @@ interface ICPSGenerator {
 This implementation of the code generator is stateless. Each separate model element is generated individually.
 
 
-### Host (Generated Code)
+### Host
 The host objects keep references to their own applications.
+#### Generated Code
 ```java
 public class Host152661025 extends BaseHost {
 	
@@ -37,8 +38,9 @@ public class Host152661025 extends BaseHost {
 } 
 ```
 
-### Application (Generated Code)
+### Application
 Applications store their `ApplicationID` and their current state of the behavior (State machine).
+#### Generated Code
 ```java 
 public class AlarmApplication extends BaseApplication<BehaviorAlarmB> {
 
@@ -59,8 +61,9 @@ public class AlarmApplication extends BaseApplication<BehaviorAlarmB> {
 }
 ```
 
-### Behavior (Generated Code)
+### Behavior
 Behavior represents a statemachine of the application. It stores and manages the possible state transitions. 
+#### Generated Code
 ```java
 public enum BehaviorAlarmB implements State<BehaviorAlarmB> {
 	 ///////////
