@@ -7,7 +7,7 @@ The CPS domain specifies application and host types and their instances, request
 * Host instances have a unique node IP address.
 * Application instances have a unique identifier.
 * State machines can define an initial state.
-* Transitions may specify an action for sending or waiting for a signal. A signal can be sent by providing an application type (with it's ID) and a signal identifier, while waiting for a signal is done by specifying its identifier.
+* Transitions may specify an action for sending or waiting for a signal. A signal can be sent by providing an application type (with its ID) and a signal identifier, while waiting for a signal is done by specifying its identifier.
 
 ## Deployment
 
