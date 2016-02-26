@@ -132,8 +132,8 @@ The runtime of the transformations is measured twice, the first graph in [[Figur
 ###### _Figure 2. Runtime of 1st M2M transformation for Client-Server scenario_
 
 We used time limits in the performance tests, 100 seconds for the smallest scales (1-8), 300 seconds for 16, 10 minutes for larger scales (32-4096).
-* As the graph shows both the [[simple and optimized Xtend batch|Simple-and-optimized-Xtend-batch-M2M-transformation]] transformations hit this limit for models above scale 128, while they are only faster then the other variants on the smallest models. 
-* The [[Xtend and EMF-IncQuery batch|Simple-Xtend-and-IncQuery-M2M-transformation]] variant is the fastest on large models, while the [[explicit traceability|Explicity-traceability-M2M-transformation]] and [[query result bookmarking|Query-result-traceability-M2M-transformation]] variants go head-to-head with one order of magnitude slower.
+* As the graph shows both the [[simple and optimized Xtend batch|Simple-and-optimized-Xtend-batch-M2M-transformation]] transformations hit this limit for models above scale 128, while they are only faster than the other variants on the smallest models. 
+* Among the batch transformations, the [[Xtend and EMF-IncQuery|Simple-Xtend-and-IncQuery-M2M-transformation]] variant is the fastest on large models, while the incremental [[explicit traceability|Explicity-traceability-M2M-transformation]] and [[query result bookmarking|Query-result-traceability-M2M-transformation]] variants go head-to-head.
 
 ![Runtime of modification and 2nd M2M transformation for Client-Server scenario](images/performance/clientserver-m2m-time-modify-2ndxform.png)
 
