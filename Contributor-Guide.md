@@ -2,7 +2,7 @@
 
 You can use [Oomph](https://www.eclipse.org/oomph) to deploy a ready to go Eclipse IDE with the projects imported and all required dependencies already installed.
 
-The setup file to add as a project in the [Oomph installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer) is the following URL: `https://raw.githubusercontent.com/IncQueryLabs/incquery-examples-cps/master/releng/org.eclipse.incquery.examples.cps.setup/EMFIncQueryDemo.setup`
+The setup file to add as a project in the [Oomph installer](https://wiki.eclipse.org/Eclipse_Oomph_Installer) is found in the main [readme](https://github.com/IncQueryLabs/incquery-examples-cps/blob/master/README.md).
   * Git password is required for [Mylyn integration](http://eclipse.github.io/) to see tasks and pull requests, if you don't want that, just enter a whitespace.
   * For the repository URI, select Git only if you have a public key added to GitHub and the private key set up correctly.
 
