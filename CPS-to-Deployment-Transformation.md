@@ -3,7 +3,7 @@
 The specification of the CPS-to-Deployment M2M transformation describes what is expected from any [[implementation variant|Alternative-transformation-methods]].
 ### Input
 
-* [[Cyber Physical System|Domains#cyber-physical-system]] instance model
+* [[Cyber Physical System|Domains#cyber-physical-system]] instance model that satisfies the validation rules defined on the [[Live Validation|Live-Validation]] page.
 
 ### Output
 
