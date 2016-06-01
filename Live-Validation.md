@@ -1,7 +1,7 @@
 The EMF-IncQuery [Validation Framework](https://wiki.eclipse.org/EMFIncQuery/UserDocumentation/Validation) offers a declarative approach for defining complex constraints on instance models that are evaluated incrementally during model editing.
 
 In the CPS demonstrator we defined a set of constraints for [[Cyber Physical System|Domains#cyber-physical-system]] instance models in the `model/validation/rules.eiq` file in the `cps.queries` project. The constraints include the following examples:
-* Hosts instances must have unique IP addresses
+* Host instances must have unique IP addresses
 * The initial state of a state machine must be among the states of the same state machine
 * Transitions must have target states, which must be in the same state machine as the source state
 * Actions of outgoing transitions from a given state must be unique
